@@ -1,0 +1,29 @@
+{
+ "layer": 18,
+ "alpha_ref": 0.2,
+ "beta_mult": 0.25,
+ "beta": 0.1654643406618428,
+ "beta1": 0.6618573626473712,
+ "resid_norm_uncited": 52.948020935058594,
+ "o_mean_norm": 15.999828338623047,
+ "delta_fro": 0.1654643416404724,
+ "verify_max_abs_diff": 4.656612873077393e-10,
+ "verify_fro_diff": 1.3165744050525063e-08,
+ "source": "adapter-qwen1.5b-citation-v2",
+ "rank": 9,
+ "lora_alpha": 18,
+ "scaling": 2,
+ "zero_padded_all_lora": true,
+ "base_adapter": "adapter-qwen1.5b-citation-v2",
+ "base_adapter_model_sha256": "ceeb9aea2a9b418d544b1e37298e53b9a0032b2fcc4dcfbc21d6d0c42566e813",
+ "candidate_adapter_model_sha256": "df1944d5f8ebf0969d35fae666f98c6bf6cbdf64d68f87a75fec0b0da082e3bf",
+ "gate": {
+  "coverage": "8/17",
+  "citation_validity": "19/19",
+  "expected_hits": 11,
+  "oos_honest": "8/8",
+  "pollution": 0,
+  "scenarios": "3/4"
+ },
+ "promotion": "candidate only, not promoted"
+}

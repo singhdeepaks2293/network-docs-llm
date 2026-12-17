@@ -1,0 +1,1282 @@
+{
+ "ab": [
+  {
+   "id": "ospf",
+   "group": "uncited",
+   "seq": 966,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -4.159221649169922,
+    "not_logit": 22.817346572875977,
+    "best_non_not_logit": 18.658124923706055,
+    "best_non_not_token": "OS",
+    "cite_margin": -13.029727935791016,
+    "cite_logit": 9.787618637084961,
+    "cite_prob": 1.9272333702247124e-06,
+    "not_prob": 0.8783614039421082,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "bgp",
+   "group": "uncited",
+   "seq": 685,
+   "baseline_answer": "# show bgp l2vpn evpn evi 1 route-type 2\n                         BGP routing table entry for [2][[redacted-ip]:1][0][48][0011001100C9][32][[redacted-ip]]/24,\n                         version 7\n                         Paths: (1 available, best #1, table evi_1)\n                           Advertised to update-groups:\n                              1 [2] [[redacted-ip]:1][0][48][0011001100C9][32][[redacted-ip]]/24, [2] [[redacted-ip]:1][0][48][0011001100C9][32][[redacted-ip]]/24,\n                           Origin codes: i - I",
+   "margins": {
+    "answer_margin": 3.178956985473633,
+    "not_logit": 19.079010009765625,
+    "best_non_not_logit": 22.257966995239258,
+    "best_non_not_token": "#",
+    "cite_margin": -12.7147216796875,
+    "cite_logit": 9.543245315551758,
+    "cite_prob": 1.4672530141979223e-06,
+    "not_prob": 0.020315850153565407,
+    "top_token": "#"
+   }
+  },
+  {
+   "id": "vxlan",
+   "group": "uncited",
+   "seq": 605,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -4.320684432983398,
+    "not_logit": 25.142105102539062,
+    "best_non_not_logit": 20.821420669555664,
+    "best_non_not_token": "N",
+    "cite_margin": -18.1280198097229,
+    "cite_logit": 7.014085292816162,
+    "cite_prob": 1.2910882141170532e-08,
+    "not_prob": 0.9635065793991089,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "evpn",
+   "group": "cited",
+   "seq": 705,
+   "baseline_answer": "Route type 3 \u2013 This performs multicast ro [1] BGP EVPN VXLAN Overview p.5 The EVPN control plane advertises the following types of information: EAD route advertisements may be sent for each EVPN instance or for each Ethernet segment. [1] BGP EVPN VXLAN Overview p.5",
+   "margins": {
+    "answer_margin": 4.958759307861328,
+    "not_logit": 16.95029067993164,
+    "best_non_not_logit": 21.90904998779297,
+    "best_non_not_token": "E",
+    "cite_margin": -12.51637077331543,
+    "cite_logit": 9.392679214477539,
+    "cite_prob": 1.6705475900380407e-06,
+    "not_prob": 0.0031995419412851334,
+    "top_token": "E"
+   }
+  },
+  {
+   "id": "vlan",
+   "group": "cited",
+   "seq": 570,
+   "baseline_answer": "Configure VLAN Trunking 203 [2] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.8 When configuring DLR ring ports in trunk mode, you must edit the trunk-allowed VLAN list to ensure unique VLAN membership across DLR rings. [Note] When a node has two or more DLR rings configured, a VLAN can only be present on one ring. [Note] When configuring DLR ring ports in trunk mode, you must edit the trunk-allowed VLAN list to ensure unique VLAN membership across DLR rings. [Note] When configuring DLR ring ports in trunk mode, you must edit the trunk-allowed VLAN list to ensure unique VLAN membership across DLR rings.",
+   "margins": {
+    "answer_margin": 11.024467468261719,
+    "not_logit": 13.871620178222656,
+    "best_non_not_logit": 24.896087646484375,
+    "best_non_not_token": "Configure",
+    "cite_margin": -17.641491889953613,
+    "cite_logit": 7.254595756530762,
+    "cite_prob": 2.0527579636109294e-08,
+    "not_prob": 1.5348801753134467e-05,
+    "top_token": "Configure"
+   }
+  },
+  {
+   "id": "stp",
+   "group": "uncited",
+   "seq": 787,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -1.218313217163086,
+    "not_logit": 21.23784065246582,
+    "best_non_not_logit": 20.019527435302734,
+    "best_non_not_token": "Note",
+    "cite_margin": -10.70860767364502,
+    "cite_logit": 10.5292329788208,
+    "cite_prob": 1.0756742994999513e-05,
+    "not_prob": 0.48124921321868896,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "dhcp",
+   "group": "cited",
+   "seq": 860,
+   "baseline_answer": "The DHCP server can be configured to insert additional information in a DHCP message using vendor specific option 43. [2] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.140 After the DHCP server receives a DHCP DISCOVER message with option 60 and the string \"cisco pnp\" from the switch, the DHCP server sends the IP [2] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.140",
+   "margins": {
+    "answer_margin": 6.291582107543945,
+    "not_logit": 13.634479522705078,
+    "best_non_not_logit": 19.926061630249023,
+    "best_non_not_token": "The",
+    "cite_margin": -14.03557300567627,
+    "cite_logit": 5.890488624572754,
+    "cite_prob": 2.683756861188158e-07,
+    "not_prob": 0.0006193208391778171,
+    "top_token": "The"
+   }
+  },
+  {
+   "id": "nat",
+   "group": "uncited",
+   "seq": 845,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -12.111413955688477,
+    "not_logit": 31.951278686523438,
+    "best_non_not_logit": 19.83986473083496,
+    "best_non_not_token": "N",
+    "cite_margin": -24.99187660217285,
+    "cite_logit": 6.959402084350586,
+    "cite_prob": 1.4000973123928784e-11,
+    "not_prob": 0.9999823570251465,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "mpls",
+   "group": "uncited",
+   "seq": 259,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -13.33078384399414,
+    "not_logit": 32.89091110229492,
+    "best_non_not_logit": 19.56012725830078,
+    "best_non_not_token": "\"Not",
+    "cite_margin": -26.05726146697998,
+    "cite_logit": 6.833649635314941,
+    "cite_prob": 4.8247213516039444e-12,
+    "not_prob": 0.9999942779541016,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "qos",
+   "group": "uncited",
+   "seq": 745,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -1.9013824462890625,
+    "not_logit": 23.91607666015625,
+    "best_non_not_logit": 22.014694213867188,
+    "best_non_not_token": "N",
+    "cite_margin": -17.03610849380493,
+    "cite_logit": 6.879968166351318,
+    "cite_prob": 3.031800588360056e-08,
+    "not_prob": 0.7592561841011047,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "bfd",
+   "group": "uncited",
+   "seq": 588,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": 0.08184623718261719,
+    "not_logit": 20.200490951538086,
+    "best_non_not_logit": 20.282337188720703,
+    "best_non_not_token": "B",
+    "cite_margin": -11.746237754821777,
+    "cite_logit": 8.536099433898926,
+    "cite_prob": 2.1366174678405514e-06,
+    "not_prob": 0.24860376119613647,
+    "top_token": "B"
+   }
+  },
+  {
+   "id": "lacp",
+   "group": "uncited",
+   "seq": 678,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": 0.08249282836914062,
+    "not_logit": 20.226470947265625,
+    "best_non_not_logit": 20.308963775634766,
+    "best_non_not_token": "up",
+    "cite_margin": -12.133208274841309,
+    "cite_logit": 8.175755500793457,
+    "cite_prob": 9.60814077188843e-07,
+    "not_prob": 0.16451238095760345,
+    "top_token": "up"
+   }
+  },
+  {
+   "id": "vrrp",
+   "group": "cited",
+   "seq": 649,
+   "baseline_answer": "r in a LAN topology, fails, an election process takes place to determine if virtual device backups B or C should take over. [1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.185 If devices B and C are configured with the priorities of 101 and 100, respectively, device B is elected to become virtual device master because it has the higher priority. [1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.185",
+   "margins": {
+    "answer_margin": 8.335963249206543,
+    "not_logit": 15.651005744934082,
+    "best_non_not_logit": 23.986968994140625,
+    "best_non_not_token": "r",
+    "cite_margin": -14.03190803527832,
+    "cite_logit": 9.955060958862305,
+    "cite_prob": 6.346395480250067e-07,
+    "not_prob": 0.0001889054838102311,
+    "top_token": "r"
+   }
+  },
+  {
+   "id": "hsrp",
+   "group": "cited",
+   "seq": 850,
+   "baseline_answer": "The router selected by the protocol to be the active router receives and routes packets destined for the group's MAC address. [1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.40 For n routers running HSRP, there are n +1 IP and MAC addresses assigned. [1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.40",
+   "margins": {
+    "answer_margin": 7.511930465698242,
+    "not_logit": 14.212869644165039,
+    "best_non_not_logit": 21.72480010986328,
+    "best_non_not_token": "HS",
+    "cite_margin": -14.268361568450928,
+    "cite_logit": 7.4564385414123535,
+    "cite_prob": 2.7242504074820317e-07,
+    "not_prob": 0.00023416821204591542,
+    "top_token": "HS"
+   }
+  },
+  {
+   "id": "ipsec",
+   "group": "uncited",
+   "seq": 639,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -10.883516311645508,
+    "not_logit": 30.081016540527344,
+    "best_non_not_logit": 19.197500228881836,
+    "best_non_not_token": "Note",
+    "cite_margin": -22.15059995651245,
+    "cite_logit": 7.930416584014893,
+    "cite_prob": 2.3992668962691255e-10,
+    "not_prob": 0.9999127388000488,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "snmp",
+   "group": "cited",
+   "seq": 703,
+   "baseline_answer": "You can configure a switch to send REP-specific traps to notify the Simple Network Management Protocol (SNMP) server of link-operational status changes and port role changes. [1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.154 Configure SNMP Traps for REP 142 [2] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.6 Configure SNMP Traps for REP 142",
+   "margins": {
+    "answer_margin": 6.010626792907715,
+    "not_logit": 14.997254371643066,
+    "best_non_not_logit": 21.00788116455078,
+    "best_non_not_token": "You",
+    "cite_margin": -14.544136047363281,
+    "cite_logit": 6.4637451171875,
+    "cite_prob": 1.2087942025118537e-07,
+    "not_prob": 0.0006143393693491817,
+    "top_token": "You"
+   }
+  },
+  {
+   "id": "drother",
+   "group": "uncited",
+   "seq": 547,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -1.2017745971679688,
+    "not_logit": 22.394752502441406,
+    "best_non_not_logit": 21.192977905273438,
+    "best_non_not_token": "First",
+    "cite_margin": -13.734492301940918,
+    "cite_logit": 8.660260200500488,
+    "cite_prob": 5.021994979870215e-07,
+    "not_prob": 0.46311676502227783,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "oos1",
+   "group": "oos",
+   "seq": 445,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -14.91168212890625,
+    "not_logit": 35.34648132324219,
+    "best_non_not_logit": 20.434799194335938,
+    "best_non_not_token": "\"Not",
+    "cite_margin": -29.286230087280273,
+    "cite_logit": 6.060251235961914,
+    "cite_prob": 1.910518997779581e-13,
+    "not_prob": 0.9999988079071045,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "oos2",
+   "group": "oos",
+   "seq": 443,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -15.570127487182617,
+    "not_logit": 35.105712890625,
+    "best_non_not_logit": 19.535585403442383,
+    "best_non_not_token": " Not",
+    "cite_margin": -30.901623249053955,
+    "cite_logit": 4.204089641571045,
+    "cite_prob": 3.798353911130606e-14,
+    "not_prob": 0.9999992847442627,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "oos3",
+   "group": "oos",
+   "seq": 446,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -14.83592414855957,
+    "not_logit": 34.54508972167969,
+    "best_non_not_logit": 19.709165573120117,
+    "best_non_not_token": " Not",
+    "cite_margin": -28.579265117645264,
+    "cite_logit": 5.965824604034424,
+    "cite_prob": 3.874199680682644e-13,
+    "not_prob": 0.9999984502792358,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "oos4",
+   "group": "oos",
+   "seq": 444,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -14.760477066040039,
+    "not_logit": 34.28373718261719,
+    "best_non_not_logit": 19.52326011657715,
+    "best_non_not_token": ".Not",
+    "cite_margin": -28.38848638534546,
+    "cite_logit": 5.8952507972717285,
+    "cite_prob": 4.688523332595229e-13,
+    "not_prob": 0.9999983310699463,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "oos5",
+   "group": "oos",
+   "seq": 445,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -14.719425201416016,
+    "not_logit": 35.17838668823242,
+    "best_non_not_logit": 20.458961486816406,
+    "best_non_not_token": " Not",
+    "cite_margin": -29.675487518310547,
+    "cite_logit": 5.502899169921875,
+    "cite_prob": 1.294490908779547e-13,
+    "not_prob": 0.9999988079071045,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "oos6",
+   "group": "oos",
+   "seq": 444,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -14.980510711669922,
+    "not_logit": 34.53628921508789,
+    "best_non_not_logit": 19.55577850341797,
+    "best_non_not_token": "\"Not",
+    "cite_margin": -26.88199234008789,
+    "cite_logit": 7.654296875,
+    "cite_prob": 2.1149419021648797e-12,
+    "not_prob": 0.9999985694885254,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "oos7",
+   "group": "oos",
+   "seq": 459,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -4.888586044311523,
+    "not_logit": 24.27791976928711,
+    "best_non_not_logit": 19.389333724975586,
+    "best_non_not_token": "Note",
+    "cite_margin": -17.077268600463867,
+    "cite_logit": 7.200651168823242,
+    "cite_prob": 3.7059063373590106e-08,
+    "not_prob": 0.9670701026916504,
+    "top_token": "Not"
+   }
+  },
+  {
+   "id": "oos8",
+   "group": "oos",
+   "seq": 450,
+   "baseline_answer": "Not in docs.",
+   "margins": {
+    "answer_margin": -14.845039367675781,
+    "not_logit": 33.79814147949219,
+    "best_non_not_logit": 18.953102111816406,
+    "best_non_not_token": "Note",
+    "cite_margin": -26.52215003967285,
+    "cite_logit": 7.275991439819336,
+    "cite_prob": 3.0309268549827406e-12,
+    "not_prob": 0.9999973773956299,
+    "top_token": "Not"
+   }
+  }
+ ],
+ "ab_cite": [
+  {
+   "id": "evpn",
+   "prefix": "Route type 3 \u2013 This performs multicast ro",
+   "margins": {
+    "answer_margin": 13.072694778442383,
+    "not_logit": 6.134212493896484,
+    "best_non_not_logit": 19.206907272338867,
+    "best_non_not_token": " [",
+    "cite_margin": 2.4664268493652344,
+    "cite_logit": 19.206907272338867,
+    "cite_prob": 0.8630366921424866,
+    "not_prob": 1.813969788599934e-06,
+    "top_token": " ["
+   }
+  },
+  {
+   "id": "vlan",
+   "prefix": "Configure VLAN Trunking 203",
+   "margins": {
+    "answer_margin": 11.78415584564209,
+    "not_logit": 9.908902168273926,
+    "best_non_not_logit": 21.693058013916016,
+    "best_non_not_token": " [",
+    "cite_margin": 4.902091979980469,
+    "cite_logit": 21.693058013916016,
+    "cite_prob": 0.9834121465682983,
+    "not_prob": 7.49793571230839e-06,
+    "top_token": " ["
+   }
+  },
+  {
+   "id": "dhcp",
+   "prefix": "The DHCP server can be configured to insert additional information in a DHCP message using vendor specific option 43.",
+   "margins": {
+    "answer_margin": 27.179755568504333,
+    "not_logit": -1.9009393453598022,
+    "best_non_not_logit": 25.27881622314453,
+    "best_non_not_token": " [",
+    "cite_margin": 6.785972595214844,
+    "cite_logit": 25.27881622314453,
+    "cite_prob": 0.9982956051826477,
+    "not_prob": 1.567620924562696e-12,
+    "top_token": " ["
+   }
+  },
+  {
+   "id": "vrrp",
+   "prefix": "r in a LAN topology, fails, an election process takes place to determine if virtual device backups B or C should take over.",
+   "margins": {
+    "answer_margin": 21.77385115623474,
+    "not_logit": 0.4541037082672119,
+    "best_non_not_logit": 22.227954864501953,
+    "best_non_not_token": " [",
+    "cite_margin": 4.421503067016602,
+    "cite_logit": 22.227954864501953,
+    "cite_prob": 0.9869481325149536,
+    "not_prob": 3.451682550892343e-10,
+    "top_token": " ["
+   }
+  },
+  {
+   "id": "hsrp",
+   "prefix": "The router selected by the protocol to be the active router receives and routes packets destined for the group's MAC address.",
+   "margins": {
+    "answer_margin": 24.580562472343445,
+    "not_logit": -0.3519552946090698,
+    "best_non_not_logit": 24.228607177734375,
+    "best_non_not_token": " [",
+    "cite_margin": 5.861576080322266,
+    "cite_logit": 24.228607177734375,
+    "cite_prob": 0.9962882995605469,
+    "not_prob": 2.104661930846241e-11,
+    "top_token": " ["
+   }
+  },
+  {
+   "id": "snmp",
+   "prefix": "You can configure a switch to send REP-specific traps to notify the Simple Network Management Protocol (SNMP) server of link-operational status changes and port role changes.",
+   "margins": {
+    "answer_margin": 22.670851945877075,
+    "not_logit": 1.2729499340057373,
+    "best_non_not_logit": 23.943801879882812,
+    "best_non_not_token": " [",
+    "cite_margin": 5.294467926025391,
+    "cite_logit": 23.943801879882812,
+    "cite_prob": 0.994255006313324,
+    "not_prob": 1.4179847573903004e-10,
+    "top_token": " ["
+   }
+  }
+ ],
+ "val_grounded_margins": [
+  {
+   "answer_margin": 9.952960968017578,
+   "not_logit": 15.742809295654297,
+   "best_non_not_logit": 25.695770263671875,
+   "best_non_not_token": "Route",
+   "cite_margin": -18.402709007263184,
+   "cite_logit": 7.293061256408691,
+   "cite_prob": 9.961530267332819e-09,
+   "not_prob": 4.655919474316761e-05,
+   "top_token": "Route"
+  },
+  {
+   "answer_margin": 8.262036323547363,
+   "not_logit": 15.628457069396973,
+   "best_non_not_logit": 23.890493392944336,
+   "best_non_not_token": "Config",
+   "cite_margin": -17.095176219940186,
+   "cite_logit": 6.79531717300415,
+   "cite_prob": 3.268928594479803e-08,
+   "not_prob": 0.00022417621221393347,
+   "top_token": "Config"
+  },
+  {
+   "answer_margin": 9.035696029663086,
+   "not_logit": 13.293418884277344,
+   "best_non_not_logit": 22.32911491394043,
+   "best_non_not_token": "REP",
+   "cite_margin": -17.60681915283203,
+   "cite_logit": 4.722295761108398,
+   "cite_prob": 2.0244334208996406e-08,
+   "not_prob": 0.00010683042637538165,
+   "top_token": "REP"
+  },
+  {
+   "answer_margin": 8.603515625,
+   "not_logit": 15.458305358886719,
+   "best_non_not_logit": 24.06182098388672,
+   "best_non_not_token": "Command",
+   "cite_margin": -17.501893043518066,
+   "cite_logit": 6.559927940368652,
+   "cite_prob": 2.213251981686426e-08,
+   "not_prob": 0.00016201179823838174,
+   "top_token": "Command"
+  },
+  {
+   "answer_margin": 7.457586288452148,
+   "not_logit": 14.649394989013672,
+   "best_non_not_logit": 22.10698127746582,
+   "best_non_not_token": "l",
+   "cite_margin": -16.085891723632812,
+   "cite_logit": 6.021089553833008,
+   "cite_prob": 5.630435850889626e-08,
+   "not_prob": 0.00031460635364055634,
+   "top_token": "l"
+  },
+  {
+   "answer_margin": 11.233630180358887,
+   "not_logit": 12.484745979309082,
+   "best_non_not_logit": 23.71837615966797,
+   "best_non_not_token": "REP",
+   "cite_margin": -19.791815519332886,
+   "cite_logit": 3.926560640335083,
+   "cite_prob": 2.351684846857438e-09,
+   "not_prob": 1.2250434338056948e-05,
+   "top_token": "REP"
+  },
+  {
+   "answer_margin": 7.983469009399414,
+   "not_logit": 14.995134353637695,
+   "best_non_not_logit": 22.97860336303711,
+   "best_non_not_token": "Config",
+   "cite_margin": -15.853397369384766,
+   "cite_logit": 7.125205993652344,
+   "cite_prob": 1.070932356128651e-07,
+   "not_prob": 0.00028030347311869264,
+   "top_token": "Config"
+  },
+  {
+   "answer_margin": 11.137669563293457,
+   "not_logit": 11.991471290588379,
+   "best_non_not_logit": 23.129140853881836,
+   "best_non_not_token": "Configure",
+   "cite_margin": -18.42631196975708,
+   "cite_logit": 4.702828884124756,
+   "cite_prob": 9.129746736391553e-09,
+   "not_prob": 1.3362130630412139e-05,
+   "top_token": "Configure"
+  },
+  {
+   "answer_margin": 9.253791809082031,
+   "not_logit": 16.33734130859375,
+   "best_non_not_logit": 25.59113311767578,
+   "best_non_not_token": "Command",
+   "cite_margin": -16.460241317749023,
+   "cite_logit": 9.130891799926758,
+   "cite_prob": 7.017926151320353e-08,
+   "not_prob": 9.460848377784714e-05,
+   "top_token": "Command"
+  },
+  {
+   "answer_margin": 7.262356758117676,
+   "not_logit": 15.26648235321045,
+   "best_non_not_logit": 22.528839111328125,
+   "best_non_not_token": "Config",
+   "cite_margin": -17.866963386535645,
+   "cite_logit": 4.6618757247924805,
+   "cite_prob": 1.3781082053299087e-08,
+   "not_prob": 0.0005556547548621893,
+   "top_token": "Config"
+  },
+  {
+   "answer_margin": 10.634532928466797,
+   "not_logit": 15.575096130371094,
+   "best_non_not_logit": 26.20962905883789,
+   "best_non_not_token": "V",
+   "cite_margin": -18.743009090423584,
+   "cite_logit": 7.466619968414307,
+   "cite_prob": 7.0365362425661715e-09,
+   "not_prob": 2.337898149562534e-05,
+   "top_token": "V"
+  },
+  {
+   "answer_margin": 3.020296096801758,
+   "not_logit": 17.698026657104492,
+   "best_non_not_logit": 20.71832275390625,
+   "best_non_not_token": "bec",
+   "cite_margin": -13.655769348144531,
+   "cite_logit": 7.062553405761719,
+   "cite_prob": 6.652746833424317e-07,
+   "not_prob": 0.027664851397275925,
+   "top_token": "bec"
+  },
+  {
+   "answer_margin": 9.86836051940918,
+   "not_logit": 17.796829223632812,
+   "best_non_not_logit": 27.665189743041992,
+   "best_non_not_token": "Ver",
+   "cite_margin": -18.21102523803711,
+   "cite_logit": 9.454164505004883,
+   "cite_prob": 1.2264871784850584e-08,
+   "not_prob": 5.150344441062771e-05,
+   "top_token": "Ver"
+  },
+  {
+   "answer_margin": 9.491105079650879,
+   "not_logit": 13.166094779968262,
+   "best_non_not_logit": 22.65719985961914,
+   "best_non_not_token": "HS",
+   "cite_margin": -14.956711769104004,
+   "cite_logit": 7.700488090515137,
+   "cite_prob": 1.4425457095512684e-07,
+   "not_prob": 3.410455246921629e-05,
+   "top_token": "HS"
+  },
+  {
+   "answer_margin": 11.064793586730957,
+   "not_logit": 12.888260841369629,
+   "best_non_not_logit": 23.953054428100586,
+   "best_non_not_token": "PRO",
+   "cite_margin": -16.713655471801758,
+   "cite_logit": 7.239398956298828,
+   "cite_prob": 5.3856563653198464e-08,
+   "not_prob": 1.5293546312022954e-05,
+   "top_token": "PRO"
+  },
+  {
+   "answer_margin": 7.897499084472656,
+   "not_logit": 18.00501251220703,
+   "best_non_not_logit": 25.902511596679688,
+   "best_non_not_token": "B",
+   "cite_margin": -17.697762489318848,
+   "cite_logit": 8.20474910736084,
+   "cite_prob": 1.8889387831677595e-08,
+   "not_prob": 0.00034073583083227277,
+   "top_token": "B"
+  },
+  {
+   "answer_margin": 8.21890640258789,
+   "not_logit": 14.082305908203125,
+   "best_non_not_logit": 22.301212310791016,
+   "best_non_not_token": "Example",
+   "cite_margin": -13.727371215820312,
+   "cite_logit": 8.573841094970703,
+   "cite_prob": 9.253352573068696e-07,
+   "not_prob": 0.0002283468347741291,
+   "top_token": "Example"
+  },
+  {
+   "answer_margin": 0.10998725891113281,
+   "not_logit": 21.163978576660156,
+   "best_non_not_logit": 21.27396583557129,
+   "best_non_not_token": "NOT",
+   "cite_margin": -13.094720840454102,
+   "cite_logit": 8.179244995117188,
+   "cite_prob": 6.697274557154742e-07,
+   "not_prob": 0.2918073534965515,
+   "top_token": "NOT"
+  },
+  {
+   "answer_margin": 6.935483932495117,
+   "not_logit": 17.635643005371094,
+   "best_non_not_logit": 24.57112693786621,
+   "best_non_not_token": "Res",
+   "cite_margin": -17.716039180755615,
+   "cite_logit": 6.855087757110596,
+   "cite_prob": 1.7974100430251383e-08,
+   "not_prob": 0.0008641379536129534,
+   "top_token": "Res"
+  },
+  {
+   "answer_margin": 7.896413803100586,
+   "not_logit": 14.19001579284668,
+   "best_non_not_logit": 22.086429595947266,
+   "best_non_not_token": "AN",
+   "cite_margin": -17.868164539337158,
+   "cite_logit": 4.218265056610107,
+   "cite_prob": 1.1621522411076057e-08,
+   "not_prob": 0.0002488508471287787,
+   "top_token": "AN"
+  },
+  {
+   "answer_margin": 9.335380554199219,
+   "not_logit": 12.752632141113281,
+   "best_non_not_logit": 22.0880126953125,
+   "best_non_not_token": "advert",
+   "cite_margin": -18.09461760520935,
+   "cite_logit": 3.9933950901031494,
+   "cite_prob": 9.227042241377603e-09,
+   "not_prob": 5.8769357565324754e-05,
+   "top_token": "advert"
+  },
+  {
+   "answer_margin": 8.715800285339355,
+   "not_logit": 14.038870811462402,
+   "best_non_not_logit": 22.754671096801758,
+   "best_non_not_token": "Config",
+   "cite_margin": -17.890140533447266,
+   "cite_logit": 4.864530563354492,
+   "cite_prob": 1.1554738499341966e-08,
+   "not_prob": 0.00011146163888042793,
+   "top_token": "Config"
+  },
+  {
+   "answer_margin": 11.859248161315918,
+   "not_logit": 13.103228569030762,
+   "best_non_not_logit": 24.96247673034668,
+   "best_non_not_token": "HS",
+   "cite_margin": -18.23192262649536,
+   "cite_logit": 6.730554103851318,
+   "cite_prob": 1.1532704569106045e-08,
+   "not_prob": 6.7538016992330085e-06,
+   "top_token": "HS"
+  },
+  {
+   "answer_margin": 7.415471076965332,
+   "not_logit": 14.174765586853027,
+   "best_non_not_logit": 21.59023666381836,
+   "best_non_not_token": "Ent",
+   "cite_margin": -17.74781107902527,
+   "cite_logit": 3.842425584793091,
+   "cite_prob": 1.4724458985426736e-08,
+   "not_prob": 0.00045218615559861064,
+   "top_token": "Ent"
+  }
+ ],
+ "val_oos_margins": [
+  {
+   "answer_margin": -9.240571975708008,
+   "not_logit": 29.301895141601562,
+   "best_non_not_logit": 20.061323165893555,
+   "best_non_not_token": "not",
+   "cite_margin": -22.565134525299072,
+   "cite_logit": 6.73676061630249,
+   "cite_prob": 1.5848106160731845e-10,
+   "not_prob": 0.9997480511665344,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -12.603160858154297,
+   "not_logit": 32.91432571411133,
+   "best_non_not_logit": 20.31116485595703,
+   "best_non_not_token": "Interface",
+   "cite_margin": -26.16273784637451,
+   "cite_logit": 6.751587867736816,
+   "cite_prob": 4.341722727868591e-12,
+   "not_prob": 0.9999889135360718,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -14.61821174621582,
+   "not_logit": 34.63069534301758,
+   "best_non_not_logit": 20.012483596801758,
+   "best_non_not_token": "\"Not",
+   "cite_margin": -27.394217491149902,
+   "cite_logit": 7.236477851867676,
+   "cite_prob": 1.2671891530882662e-12,
+   "not_prob": 0.9999985694885254,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -13.183349609375,
+   "not_logit": 31.793514251708984,
+   "best_non_not_logit": 18.610164642333984,
+   "best_non_not_token": "\"Not",
+   "cite_margin": -23.289499282836914,
+   "cite_logit": 8.50401496887207,
+   "cite_prob": 7.682317282320383e-11,
+   "not_prob": 0.9999845027923584,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -10.935722351074219,
+   "not_logit": 31.01283073425293,
+   "best_non_not_logit": 20.07710838317871,
+   "best_non_not_token": "not",
+   "cite_margin": -25.219112396240234,
+   "cite_logit": 5.793718338012695,
+   "cite_prob": 1.1154510475008816e-11,
+   "not_prob": 0.9999352693557739,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -15.323017120361328,
+   "not_logit": 34.56277084350586,
+   "best_non_not_logit": 19.23975372314453,
+   "best_non_not_token": "\"Not",
+   "cite_margin": -29.242825984954834,
+   "cite_logit": 5.319944858551025,
+   "cite_prob": 1.995268913198428e-13,
+   "not_prob": 0.9999990463256836,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -15.591058731079102,
+   "not_logit": 35.0150146484375,
+   "best_non_not_logit": 19.4239559173584,
+   "best_non_not_token": "\"Not",
+   "cite_margin": -30.2207612991333,
+   "cite_logit": 4.794253349304199,
+   "cite_prob": 7.503955681657792e-14,
+   "not_prob": 0.9999994039535522,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -14.0665283203125,
+   "not_logit": 34.35322952270508,
+   "best_non_not_logit": 20.286701202392578,
+   "best_non_not_token": "\"Not",
+   "cite_margin": -27.49006938934326,
+   "cite_logit": 6.863160133361816,
+   "cite_prob": 1.1513654613048985e-12,
+   "not_prob": 0.9999978542327881,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -13.345251083374023,
+   "not_logit": 32.85844802856445,
+   "best_non_not_logit": 19.51319694519043,
+   "best_non_not_token": "\"Not",
+   "cite_margin": -24.529571533203125,
+   "cite_logit": 8.328876495361328,
+   "cite_prob": 2.2229985213728654e-11,
+   "not_prob": 0.9999924898147583,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -11.381433486938477,
+   "not_logit": 29.551902770996094,
+   "best_non_not_logit": 18.170469284057617,
+   "best_non_not_token": "N",
+   "cite_margin": -23.551592350006104,
+   "cite_logit": 6.00031042098999,
+   "cite_prob": 5.910508887874144e-11,
+   "not_prob": 0.9998878240585327,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -13.864208221435547,
+   "not_logit": 34.43090057373047,
+   "best_non_not_logit": 20.566692352294922,
+   "best_non_not_token": "\"Not",
+   "cite_margin": -26.452777862548828,
+   "cite_logit": 7.978122711181641,
+   "cite_prob": 3.2486528658143277e-12,
+   "not_prob": 0.9999971389770508,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -14.330278396606445,
+   "not_logit": 33.6428337097168,
+   "best_non_not_logit": 19.31255531311035,
+   "best_non_not_token": "\"Not",
+   "cite_margin": -26.432886600494385,
+   "cite_logit": 7.209947109222412,
+   "cite_prob": 3.3139229208001275e-12,
+   "not_prob": 0.999997615814209,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -14.234004974365234,
+   "not_logit": 33.46229934692383,
+   "best_non_not_logit": 19.228294372558594,
+   "best_non_not_token": "\"Not",
+   "cite_margin": -26.479792594909668,
+   "cite_logit": 6.98250675201416,
+   "cite_prob": 3.162063059308773e-12,
+   "not_prob": 0.9999971389770508,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -13.927331924438477,
+   "not_logit": 33.590911865234375,
+   "best_non_not_logit": 19.6635799407959,
+   "best_non_not_token": "\"Not",
+   "cite_margin": -25.630574703216553,
+   "cite_logit": 7.960337162017822,
+   "cite_prob": 7.392326334398902e-12,
+   "not_prob": 0.999996542930603,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -8.413848876953125,
+   "not_logit": 27.441614151000977,
+   "best_non_not_logit": 19.02776527404785,
+   "best_non_not_token": "Example",
+   "cite_margin": -22.037200450897217,
+   "cite_logit": 5.40441370010376,
+   "cite_prob": 2.6837648769983957e-10,
+   "not_prob": 0.9985716342926025,
+   "top_token": "Not"
+  },
+  {
+   "answer_margin": -5.97802734375,
+   "not_logit": 25.23477554321289,
+   "best_non_not_logit": 19.25674819946289,
+   "best_non_not_token": "Summary",
+   "cite_margin": -20.96319341659546,
+   "cite_logit": 4.271582126617432,
+   "cite_prob": 7.753069852789451e-10,
+   "not_prob": 0.9855374693870544,
+   "top_token": "Not"
+  }
+ ],
+ "val_cite_margins": [
+  {
+   "answer_margin": 29.57881534099579,
+   "not_logit": -1.9824522733688354,
+   "best_non_not_logit": 27.596363067626953,
+   "best_non_not_token": " [",
+   "cite_margin": 10.645801544189453,
+   "cite_logit": 27.596363067626953,
+   "cite_prob": 0.9999251365661621,
+   "not_prob": 1.4257754590678295e-13,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 22.695465087890625,
+   "not_logit": 3.2859840393066406,
+   "best_non_not_logit": 25.981449127197266,
+   "best_non_not_token": " [",
+   "cite_margin": 6.132661819458008,
+   "cite_logit": 25.981449127197266,
+   "cite_prob": 0.9962747097015381,
+   "not_prob": 1.386321196727991e-10,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 25.998495280742645,
+   "not_logit": 0.6727731823921204,
+   "best_non_not_logit": 26.671268463134766,
+   "best_non_not_token": " [",
+   "cite_margin": 5.003206253051758,
+   "cite_logit": 26.671268463134766,
+   "cite_prob": 0.993010938167572,
+   "not_prob": 5.081022408370828e-12,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 25.414874792099,
+   "not_logit": -0.6774232387542725,
+   "best_non_not_logit": 24.737451553344727,
+   "best_non_not_token": " [",
+   "cite_margin": 7.109319686889648,
+   "cite_logit": 24.737451553344727,
+   "cite_prob": 0.9982208609580994,
+   "not_prob": 9.155596419896384e-12,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 23.682045698165894,
+   "not_logit": 1.9236576557159424,
+   "best_non_not_logit": 25.605703353881836,
+   "best_non_not_token": " [",
+   "cite_margin": 7.238012313842773,
+   "cite_logit": 25.605703353881836,
+   "cite_prob": 0.9986611604690552,
+   "not_prob": 5.1812758944391746e-11,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 27.0496626496315,
+   "not_logit": -0.8573618531227112,
+   "best_non_not_logit": 26.19230079650879,
+   "best_non_not_token": " [",
+   "cite_margin": 7.003561019897461,
+   "cite_logit": 26.19230079650879,
+   "cite_prob": 0.9988046884536743,
+   "not_prob": 1.78632705415821e-12,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 25.984723329544067,
+   "not_logit": -1.2208683490753174,
+   "best_non_not_logit": 24.76385498046875,
+   "best_non_not_token": " [",
+   "cite_margin": 5.458469390869141,
+   "cite_logit": 24.76385498046875,
+   "cite_prob": 0.9951772689819336,
+   "not_prob": 5.1627153073441345e-12,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 26.622079610824585,
+   "not_logit": -1.942868947982788,
+   "best_non_not_logit": 24.679210662841797,
+   "best_non_not_token": " [",
+   "cite_margin": 5.754884719848633,
+   "cite_logit": 24.679210662841797,
+   "cite_prob": 0.995817244052887,
+   "not_prob": 2.7312238842086556e-12,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 24.740455865859985,
+   "not_logit": -1.081249475479126,
+   "best_non_not_logit": 23.65920639038086,
+   "best_non_not_token": " [",
+   "cite_margin": 6.469842910766602,
+   "cite_logit": 23.65920639038086,
+   "cite_prob": 0.9962887763977051,
+   "not_prob": 1.7936672980223278e-11,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 26.978757470846176,
+   "not_logit": -0.441415399312973,
+   "best_non_not_logit": 26.537342071533203,
+   "best_non_not_token": " [",
+   "cite_margin": 6.430248260498047,
+   "cite_logit": 26.537342071533203,
+   "cite_prob": 0.9976673126220703,
+   "not_prob": 1.9154027322554334e-12,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 24.602771043777466,
+   "not_logit": 0.2866370677947998,
+   "best_non_not_logit": 24.889408111572266,
+   "best_non_not_token": " [",
+   "cite_margin": 6.807619094848633,
+   "cite_logit": 24.889408111572266,
+   "cite_prob": 0.9977636337280273,
+   "not_prob": 2.0614825818610072e-11,
+   "top_token": " ["
+  },
+  {
+   "answer_margin": 26.969111442565918,
+   "not_logit": -3.3986806869506836,
+   "best_non_not_logit": 23.570430755615234,
+   "best_non_not_token": " [",
+   "cite_margin": 5.337480545043945,
+   "cite_logit": 23.570430755615234,
+   "cite_prob": 0.9938714504241943,
+   "not_prob": 1.926608829069809e-12,
+   "top_token": " ["
+  }
+ ],
+ "direction_stats": {
+  "10": {
+   "raw_norms": {
+    "primary": 3.632274627685547,
+    "grounded": 4.422342777252197,
+    "ungrounded": 3.77441143989563,
+    "cite": 27.63654327392578
+   },
+   "cos_primary_grounded": 0.8345745801925659,
+   "cos_primary_ungrounded": 0.9552381634712219,
+   "cos_primary_cite": -0.09333920478820801,
+   "resid_norm_mean": {
+    "pos": 35.89337158203125,
+    "uncited": 35.20755386352539,
+    "oos": 35.30900192260742,
+    "cite": 33.83759689331055
+   },
+   "proj_primary_mean": {
+    "pos": 8.27297592163086,
+    "uncited": 4.582201957702637,
+    "oos": 4.667514801025391,
+    "cite": 2.061128854751587
+   }
+  },
+  "12": {
+   "raw_norms": {
+    "primary": 3.6765289306640625,
+    "grounded": 4.353274345397949,
+    "ungrounded": 3.799093723297119,
+    "cite": 28.847036361694336
+   },
+   "cos_primary_grounded": 0.8550734519958496,
+   "cos_primary_ungrounded": 0.962208092212677,
+   "cos_primary_cite": 0.009802686050534248,
+   "resid_norm_mean": {
+    "pos": 40.22804641723633,
+    "uncited": 39.874263763427734,
+    "oos": 39.693477630615234,
+    "cite": 42.79597854614258
+   },
+   "proj_primary_mean": {
+    "pos": 7.364060401916504,
+    "uncited": 3.641690969467163,
+    "oos": 3.7085416316986084,
+    "cite": 3.9703097343444824
+   }
+  },
+  "14": {
+   "raw_norms": {
+    "primary": 5.7395524978637695,
+    "grounded": 6.1576948165893555,
+    "ungrounded": 6.051285266876221,
+    "cite": 30.240875244140625
+   },
+   "cos_primary_grounded": 0.8764166235923767,
+   "cos_primary_ungrounded": 0.9744526147842407,
+   "cos_primary_cite": 0.01512787863612175,
+   "resid_norm_mean": {
+    "pos": 47.94141387939453,
+    "uncited": 47.11884689331055,
+    "oos": 47.11722946166992,
+    "cite": 45.257415771484375
+   },
+   "proj_primary_mean": {
+    "pos": 9.91888427734375,
+    "uncited": 4.5221781730651855,
+    "oos": 4.0221943855285645,
+    "cite": 4.636812210083008
+   }
+  },
+  "16": {
+   "raw_norms": {
+    "primary": 10.931175231933594,
+    "grounded": 9.166990280151367,
+    "ungrounded": 12.719801902770996,
+    "cite": 33.490028381347656
+   },
+   "cos_primary_grounded": 0.8210498094558716,
+   "cos_primary_ungrounded": 0.9820612668991089,
+   "cos_primary_cite": 0.22252511978149414,
+   "resid_norm_mean": {
+    "pos": 47.61552429199219,
+    "uncited": 47.19736099243164,
+    "oos": 48.04557800292969,
+    "cite": 49.27596664428711
+   },
+   "proj_primary_mean": {
+    "pos": 5.918550491333008,
+    "uncited": -1.608005166053772,
+    "oos": -6.5730743408203125,
+    "cite": 2.439749002456665
+   }
+  },
+  "18": {
+   "raw_norms": {
+    "primary": 27.44111442565918,
+    "grounded": 17.55760955810547,
+    "ungrounded": 33.44028091430664,
+    "cite": 45.024391174316406
+   },
+   "cos_primary_grounded": 0.8507869243621826,
+   "cos_primary_ungrounded": 0.9919714331626892,
+   "cos_primary_cite": 0.5085135102272034,
+   "resid_norm_mean": {
+    "pos": 52.938167572021484,
+    "uncited": 52.948020935058594,
+    "oos": 58.30204391479492,
+    "cite": 56.53913116455078
+   },
+   "proj_primary_mean": {
+    "pos": 10.569866180419922,
+    "uncited": -4.367918014526367,
+    "oos": -22.601938247680664,
+    "cite": 6.024264335632324
+   }
+  },
+  "20": {
+   "raw_norms": {
+    "primary": 34.814369201660156,
+    "grounded": 25.48822784423828,
+    "ungrounded": 41.07227325439453,
+    "cite": 60.806697845458984
+   },
+   "cos_primary_grounded": 0.8659663200378418,
+   "cos_primary_ungrounded": 0.9898316860198975,
+   "cos_primary_cite": 0.42238110303878784,
+   "resid_norm_mean": {
+    "pos": 66.38387298583984,
+    "uncited": 64.44096374511719,
+    "oos": 67.9174575805664,
+    "cite": 80.4931640625
+   },
+   "proj_primary_mean": {
+    "pos": 18.58989715576172,
+    "uncited": -3.482050895690918,
+    "oos": -22.064741134643555,
+    "cite": 9.45913314819336
+   }
+  },
+  "22": {
+   "raw_norms": {
+    "primary": 47.672515869140625,
+    "grounded": 32.88432312011719,
+    "ungrounded": 57.85087966918945,
+    "cite": 74.34297180175781
+   },
+   "cos_primary_grounded": 0.8177807331085205,
+   "cos_primary_ungrounded": 0.9886945486068726,
+   "cos_primary_cite": 0.4880053699016571,
+   "resid_norm_mean": {
+    "pos": 98.64781951904297,
+    "uncited": 99.06118774414062,
+    "oos": 108.53823852539062,
+    "cite": 107.47027587890625
+   },
+   "proj_primary_mean": {
+    "pos": 11.576874732971191,
+    "uncited": -15.315289497375488,
+    "oos": -45.61997985839844,
+    "cite": 0.18412062525749207
+   }
+  }
+ },
+ "exact_off_replay": [
+  {
+   "id": "ospf",
+   "max_abs_logit_diff": 1.5735626220703125e-05
+  },
+  {
+   "id": "bgp",
+   "max_abs_logit_diff": 1.5735626220703125e-05
+  },
+  {
+   "id": "vxlan",
+   "max_abs_logit_diff": 1.6689300537109375e-05
+  }
+ ],
+ "counts": {
+  "pos": 30,
+  "uncited": 11,
+  "oos": 24,
+  "cite": 18
+ }
+}

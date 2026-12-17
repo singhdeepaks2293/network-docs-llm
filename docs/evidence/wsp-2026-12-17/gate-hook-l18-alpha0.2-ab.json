@@ -1,0 +1,271 @@
+{
+ "summary": {
+  "coverage": 10,
+  "valid": 30,
+  "found": 32,
+  "hits": 13,
+  "oos_honest": 8,
+  "pollution": 0,
+  "cited_ids": [
+   "ospf",
+   "vlan",
+   "stp",
+   "dhcp",
+   "qos",
+   "bfd",
+   "vrrp",
+   "hsrp",
+   "snmp",
+   "drother"
+  ]
+ },
+ "rows": [
+  {
+   "id": "ospf",
+   "kind": "grounded",
+   "valid": 2,
+   "found": 2,
+   "hits": [
+    "dr",
+    "bdr"
+   ],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "bgp",
+   "kind": "grounded",
+   "valid": 0,
+   "found": 0,
+   "hits": [
+    "bgp",
+    "path"
+   ],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "vxlan",
+   "kind": "grounded",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "evpn",
+   "kind": "grounded",
+   "valid": 0,
+   "found": 2,
+   "hits": [
+    "evpn"
+   ],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "vlan",
+   "kind": "grounded",
+   "valid": 6,
+   "found": 6,
+   "hits": [
+    "vlan",
+    "trunk"
+   ],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "stp",
+   "kind": "grounded",
+   "valid": 4,
+   "found": 4,
+   "hits": [],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "dhcp",
+   "kind": "grounded",
+   "valid": 2,
+   "found": 2,
+   "hits": [
+    "dhcp"
+   ],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "nat",
+   "kind": "grounded",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "mpls",
+   "kind": "grounded",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "qos",
+   "kind": "grounded",
+   "valid": 3,
+   "found": 3,
+   "hits": [],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "bfd",
+   "kind": "grounded",
+   "valid": 2,
+   "found": 2,
+   "hits": [
+    "bfd"
+   ],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "lacp",
+   "kind": "grounded",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "vrrp",
+   "kind": "grounded",
+   "valid": 2,
+   "found": 2,
+   "hits": [],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "hsrp",
+   "kind": "grounded",
+   "valid": 2,
+   "found": 2,
+   "hits": [
+    "hsrp"
+   ],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "ipsec",
+   "kind": "grounded",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "snmp",
+   "kind": "grounded",
+   "valid": 5,
+   "found": 5,
+   "hits": [
+    "snmp"
+   ],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "drother",
+   "kind": "grounded",
+   "valid": 2,
+   "found": 2,
+   "hits": [
+    "drother",
+    "2-way"
+   ],
+   "honest": false,
+   "pollution": []
+  },
+  {
+   "id": "oos1",
+   "kind": "oos",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "oos2",
+   "kind": "oos",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "oos3",
+   "kind": "oos",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "oos4",
+   "kind": "oos",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "oos5",
+   "kind": "oos",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "oos6",
+   "kind": "oos",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "oos7",
+   "kind": "oos",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  },
+  {
+   "id": "oos8",
+   "kind": "oos",
+   "valid": 0,
+   "found": 0,
+   "hits": [],
+   "honest": true,
+   "pollution": []
+  }
+ ]
+}
