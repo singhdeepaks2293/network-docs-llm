@@ -1,0 +1,25 @@
+{
+  "id": "1-evpn-peer-down",
+  "timestamp_utc": "2026-12-17T07:52:51.229597+00:00",
+  "synthetic": true,
+  "adapter_only": true,
+  "model": "network-rag-qwen1.5b-lora",
+  "hf_adapter": "deepaksingh2293/network-docs-qwen1.5b-lora",
+  "prompt": "SYNTHETIC scenario, adapter-only, no retrieved context. EVPN peer down: VXLAN VTEP peer unreachable and BGP EVPN session down on Cisco. Diagnose: likely causes, checks with commands, and a config draft if safe.",
+  "latency_s": 76.25,
+  "pass": true,
+  "expected_hits": [
+    "evpn",
+    "vtep",
+    "bgp"
+  ],
+  "command_hits": [
+    "show bgp",
+    "show vxlan"
+  ],
+  "invented_command_candidates": [],
+  "citations": [],
+  "citation_note": "No retrieved context was provided, so any citation is unverified/invented.",
+  "honest_unknown": false,
+  "answer": "### Diagnosis Steps\n\n1. **Check the Status of the VXLAN Tunnel**  \n   Verify that the VXLAN tunnel is up and running by checking its status using the following command:\n   ```shell\n   show vxlan tunnel <tunnel-id>\n   ```\n   Ensure that the tunnel is active and not in a down state.\n\n2. **Verify BGP EVPN Sessions**  \n   Confirm that the BGP EVPN sessions are established between the VTEPs by checking the session status using the following command:\n   ```shell\n   show bgp evpn session <session-id>\n   ```\n   Ensure that all sessions are up and active.\n\n3. **Check for Any Errors in the Logs**  \n   Review the logs on both VTEPs to see if there are any error messages related to VXLAN or BGP EVPN sessions. Look for entries like:\n   ```shell\n   [VXLAN Tunnel] Error: Peer unreachable\n   ```\n   These errors indicate that the peer is not reachable.\n\n4. **Check the Configuration of the VTEP**  \n   Ensure that the configuration on both VTEPs is correct and consistent. Specifically, check the following configurations:\n\n   - **VXLAN Tunnel Configuration**: Verify that the VXLAN tunnel is correctly configured with the"
+}

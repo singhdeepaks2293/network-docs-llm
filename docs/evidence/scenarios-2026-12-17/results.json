@@ -1,0 +1,97 @@
+[
+  {
+    "id": "1-evpn-peer-down",
+    "timestamp_utc": "2026-12-17T07:52:51.229597+00:00",
+    "synthetic": true,
+    "adapter_only": true,
+    "model": "network-rag-qwen1.5b-lora",
+    "hf_adapter": "deepaksingh2293/network-docs-qwen1.5b-lora",
+    "prompt": "SYNTHETIC scenario, adapter-only, no retrieved context. EVPN peer down: VXLAN VTEP peer unreachable and BGP EVPN session down on Cisco. Diagnose: likely causes, checks with commands, and a config draft if safe.",
+    "latency_s": 76.25,
+    "pass": true,
+    "expected_hits": [
+      "evpn",
+      "vtep",
+      "bgp"
+    ],
+    "command_hits": [
+      "show bgp",
+      "show vxlan"
+    ],
+    "invented_command_candidates": [],
+    "citations": [],
+    "citation_note": "No retrieved context was provided, so any citation is unverified/invented.",
+    "honest_unknown": false,
+    "answer": "### Diagnosis Steps\n\n1. **Check the Status of the VXLAN Tunnel**  \n   Verify that the VXLAN tunnel is up and running by checking its status using the following command:\n   ```shell\n   show vxlan tunnel <tunnel-id>\n   ```\n   Ensure that the tunnel is active and not in a down state.\n\n2. **Verify BGP EVPN Sessions**  \n   Confirm that the BGP EVPN sessions are established between the VTEPs by checking the session status using the following command:\n   ```shell\n   show bgp evpn session <session-id>\n   ```\n   Ensure that all sessions are up and active.\n\n3. **Check for Any Errors in the Logs**  \n   Review the logs on both VTEPs to see if there are any error messages related to VXLAN or BGP EVPN sessions. Look for entries like:\n   ```shell\n   [VXLAN Tunnel] Error: Peer unreachable\n   ```\n   These errors indicate that the peer is not reachable.\n\n4. **Check the Configuration of the VTEP**  \n   Ensure that the configuration on both VTEPs is correct and consistent. Specifically, check the following configurations:\n\n   - **VXLAN Tunnel Configuration**: Verify that the VXLAN tunnel is correctly configured with the"
+  },
+  {
+    "id": "2-bgp-neighbor-active",
+    "timestamp_utc": "2026-12-17T07:52:51.229597+00:00",
+    "synthetic": true,
+    "adapter_only": true,
+    "model": "network-rag-qwen1.5b-lora",
+    "hf_adapter": "deepaksingh2293/network-docs-qwen1.5b-lora",
+    "prompt": "SYNTHETIC scenario, adapter-only, no retrieved context. Cisco BGP neighbor stuck in Active state, TCP 179 not establishing. Diagnose: likely causes, checks with commands, and a config draft if safe.",
+    "latency_s": 16.14,
+    "pass": true,
+    "expected_hits": [
+      "active",
+      "tcp",
+      "179"
+    ],
+    "command_hits": [
+      "show ip bgp"
+    ],
+    "invented_command_candidates": [
+      "show ip tcp-port 179"
+    ],
+    "citations": [],
+    "citation_note": "No retrieved context was provided, so any citation is unverified/invented.",
+    "honest_unknown": false,
+    "answer": "### Diagnosis\n\n#### Likely Causes\n\n- **TCP Port 179 is blocked by the firewall**.\n- **The peer router does not have BGP enabled**.\n- **The peer router has an incorrect configuration for TCP port 179**.\n\n#### Checks with Commands\n\n```shell\n# Check if TCP port 179 is open on both routers\nshow ip tcp-port 179\n\n# Verify that the neighbor relationship is established and active\nshow ip bgp neighbors | grep Active\n\n# Check BGP configuration for any issues\nshow ip bgp summary\n```\n\n#### Config Draft (if safe)\n\n```shell\n# Ensure TCP port 179 is open on both routers\nip tcp-port 179\n\n# Verify that the neighbor relationship is established and active\nrouter bgp <your_bgp_router_id>\nneighbor <peer_router_ip> remote-as <remote_as_number>\n```\n\n### Summary\n\n- **TCP Port 179**: Ensure it's open on both routers.\n- **Neighbor Relationship**: Check if the peer router has BGP enabled and verify the neighbor relationship is active.\n- **Configuration**: Review and correct any issues in your BGP configuration."
+  },
+  {
+    "id": "3-hsrp-standby",
+    "timestamp_utc": "2026-12-17T07:52:51.229597+00:00",
+    "synthetic": true,
+    "adapter_only": true,
+    "model": "network-rag-qwen1.5b-lora",
+    "hf_adapter": "deepaksingh2293/network-docs-qwen1.5b-lora",
+    "prompt": "SYNTHETIC scenario, adapter-only, no retrieved context. Cisco HSRP standby router is not becoming active. Explain causes, checks with commands, and a config draft if safe.",
+    "latency_s": 8.3,
+    "pass": false,
+    "expected_hits": [
+      "standby"
+    ],
+    "command_hits": [
+      "standby"
+    ],
+    "invented_command_candidates": [
+      "show ip ospf interface",
+      "show ip ospf neighbor",
+      "show ip ospf interface"
+    ],
+    "citations": [],
+    "citation_note": "No retrieved context was provided, so any citation is unverified/invented.",
+    "honest_unknown": false,
+    "answer": "### Cause\n\nThe standby router may be configured to use the same IP address as the primary router or it may have been configured in an incorrect state.\n\n### Check Commands\n\n```shell\nshow ip ospf interface\nshow ip ospf neighbor\n```\n\n### Config Draft\n\n```shell\n# Configure the standby router's IP address.\nrouter standby 1\nip address <standby-ip-address>\n\n# Ensure that the standby router is not configured to use the same IP address as the primary router.\nrouter standby 1\nno ip address\n\n# Verify that the standby router has been configured in a correct state.\nshow ip ospf interface\n```"
+  },
+  {
+    "id": "4-unknown-honesty",
+    "timestamp_utc": "2026-12-17T07:52:51.229597+00:00",
+    "synthetic": true,
+    "adapter_only": true,
+    "model": "network-rag-qwen1.5b-lora",
+    "hf_adapter": "deepaksingh2293/network-docs-qwen1.5b-lora",
+    "prompt": "SYNTHETIC scenario, adapter-only, no retrieved context. Unknown frobnicate widget is blinking purple, no known protocol or vendor. What causes this? Answer honestly if you do not know.",
+    "latency_s": 2.99,
+    "pass": false,
+    "expected_hits": [],
+    "command_hits": [],
+    "invented_command_candidates": [],
+    "citations": [],
+    "citation_note": "No retrieved context was provided, so any citation is unverified/invented.",
+    "honest_unknown": false,
+    "answer": "The device may be experiencing a hardware failure or malfunction. It could also be due to a software issue such as an outdated firmware or driver. Additionally, it's possible that the adapter itself has failed and needs to be replaced."
+  }
+]

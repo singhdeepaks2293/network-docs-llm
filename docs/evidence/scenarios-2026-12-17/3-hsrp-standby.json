@@ -1,0 +1,26 @@
+{
+  "id": "3-hsrp-standby",
+  "timestamp_utc": "2026-12-17T07:52:51.229597+00:00",
+  "synthetic": true,
+  "adapter_only": true,
+  "model": "network-rag-qwen1.5b-lora",
+  "hf_adapter": "deepaksingh2293/network-docs-qwen1.5b-lora",
+  "prompt": "SYNTHETIC scenario, adapter-only, no retrieved context. Cisco HSRP standby router is not becoming active. Explain causes, checks with commands, and a config draft if safe.",
+  "latency_s": 8.3,
+  "pass": false,
+  "expected_hits": [
+    "standby"
+  ],
+  "command_hits": [
+    "standby"
+  ],
+  "invented_command_candidates": [
+    "show ip ospf interface",
+    "show ip ospf neighbor",
+    "show ip ospf interface"
+  ],
+  "citations": [],
+  "citation_note": "No retrieved context was provided, so any citation is unverified/invented.",
+  "honest_unknown": false,
+  "answer": "### Cause\n\nThe standby router may be configured to use the same IP address as the primary router or it may have been configured in an incorrect state.\n\n### Check Commands\n\n```shell\nshow ip ospf interface\nshow ip ospf neighbor\n```\n\n### Config Draft\n\n```shell\n# Configure the standby router's IP address.\nrouter standby 1\nip address <standby-ip-address>\n\n# Ensure that the standby router is not configured to use the same IP address as the primary router.\nrouter standby 1\nno ip address\n\n# Verify that the standby router has been configured in a correct state.\nshow ip ospf interface\n```"
+}

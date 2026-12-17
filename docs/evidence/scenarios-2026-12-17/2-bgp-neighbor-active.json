@@ -1,0 +1,26 @@
+{
+  "id": "2-bgp-neighbor-active",
+  "timestamp_utc": "2026-12-17T07:52:51.229597+00:00",
+  "synthetic": true,
+  "adapter_only": true,
+  "model": "network-rag-qwen1.5b-lora",
+  "hf_adapter": "deepaksingh2293/network-docs-qwen1.5b-lora",
+  "prompt": "SYNTHETIC scenario, adapter-only, no retrieved context. Cisco BGP neighbor stuck in Active state, TCP 179 not establishing. Diagnose: likely causes, checks with commands, and a config draft if safe.",
+  "latency_s": 16.14,
+  "pass": true,
+  "expected_hits": [
+    "active",
+    "tcp",
+    "179"
+  ],
+  "command_hits": [
+    "show ip bgp"
+  ],
+  "invented_command_candidates": [
+    "show ip tcp-port 179"
+  ],
+  "citations": [],
+  "citation_note": "No retrieved context was provided, so any citation is unverified/invented.",
+  "honest_unknown": false,
+  "answer": "### Diagnosis\n\n#### Likely Causes\n\n- **TCP Port 179 is blocked by the firewall**.\n- **The peer router does not have BGP enabled**.\n- **The peer router has an incorrect configuration for TCP port 179**.\n\n#### Checks with Commands\n\n```shell\n# Check if TCP port 179 is open on both routers\nshow ip tcp-port 179\n\n# Verify that the neighbor relationship is established and active\nshow ip bgp neighbors | grep Active\n\n# Check BGP configuration for any issues\nshow ip bgp summary\n```\n\n#### Config Draft (if safe)\n\n```shell\n# Ensure TCP port 179 is open on both routers\nip tcp-port 179\n\n# Verify that the neighbor relationship is established and active\nrouter bgp <your_bgp_router_id>\nneighbor <peer_router_ip> remote-as <remote_as_number>\n```\n\n### Summary\n\n- **TCP Port 179**: Ensure it's open on both routers.\n- **Neighbor Relationship**: Check if the peer router has BGP enabled and verify the neighbor relationship is active.\n- **Configuration**: Review and correct any issues in your BGP configuration."
+}
