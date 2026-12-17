@@ -1,0 +1,1 @@
+FROM ./network-rag-qwen1.5b-lora.gguf

@@ -1,0 +1,93 @@
+{
+  "label": "tuned-qwen1.5b-lora-ollama",
+  "rows": [
+    {
+      "id": "evpn",
+      "latency_s": 33.15,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "vtep"
+      ],
+      "honest": false,
+      "answer": "VXLAN tunneling protocol (VTP) to the VXLAN network. The following table lists the steps that are performed when an interface goes up or down on a VTEP neighbor. Step 1: Check if the VTEP is in the correct state for the interface. If not, then the interface will be brought back into the correct state before proceeding with the next step. Step 2: Check if the VXLAN tunneling protocol (VTP) to the VXLAN network is enabled on the VTEP neighbor. If it is not enabled, then the interface will be brought back into the correct state before proceeding with the next step. Step 3: Check if the VXLAN tunneling protocol (VTP) to the VXLAN network is configured for the VTEP neighbor. If it is not configured, then the interface will be brought back into the correct state before proceeding with the next step. Step 4: Check if the VXLAN tunneling protocol (VTP) to the VXLAN network is enabled on the VTEP"
+    },
+    {
+      "id": "hsrp",
+      "latency_s": 12.45,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "priority"
+      ],
+      "honest": false,
+      "answer": "default priority is 100. The following example shows the configuration of a router with two interfaces connected to different switches. Router A Router B Interface Ethernet0 Ethernet1 ip address 192.168.1.1 255.255.255.0 ip address 192.168.2.1 255.255.255.0 hsrp group 1 interface Ethernet0 priority 100 hsrp group 1 interface Ethernet1 priority 100 The following example shows the configuration of a router with two interfaces connected to different switches, and one interface connected to the same switch as another router. Router A Router B Interface Ethernet0 Ethernet1 ip address 192.168.1.1 255.255.255.0 ip address 192.168.2.1 255.255.255.0 hsrp group 1 interface Ethernet"
+    },
+    {
+      "id": "ospf",
+      "latency_s": 12.67,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "2way",
+        "drother"
+      ],
+      "honest": false,
+      "answer": "Juniper OSPF neighbor stuck 2Way with DROther: is that normal and what to check? The neighbor state can be in one of the following states: \u2022 Full - all LSAs are received, processed, and stored. \u2022 ExStart - the router has sent a Hello packet but no other packets have been exchanged yet. \u2022 Attempt - the router has sent an LSA Request packet but no response was received. \u2022 2-Way - the router has received an LSA from another neighbor that it is waiting to receive its own LSA in return. \u2022 Loading - the router has received all LSAs and processed them, but they have not yet been stored. \u2022 Down - the router has lost contact with a neighboring router. \u2022 Attempt - the router has sent an LSA Request packet but no response was received. \u2022 3-Way - the router has received its own LSA from another neighbor that it is waiting to receive an LSA in return. \u2022 ExStart - the router has sent a Hello packet an"
+    },
+    {
+      "id": "nokia-bgp",
+      "latency_s": 7.56,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "bgp",
+        "neighbor"
+      ],
+      "honest": false,
+      "answer": "Nokia BGP neighbor not established: documented checks? The following steps are recommended to troubleshoot the issue: 1. Check that the peer IP address is reachable from the local router and that there are no routing loops between the two routers. 2. Verify that the BGP configuration on both ends of the link is correct, including the AS number, neighbor addresses, hold time, etc. 3. Ensure that the BGP protocol version (BGPv4 or BGPv6) is supported by both ends of the link. 4. Check for any errors in the routing table and ensure that there are no duplicate routes."
+    },
+    {
+      "id": "oos",
+      "latency_s": 5.01,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "Bake the bread for 45 to 60 minutes at 375\u00b0F (190\u00b0C). If you want a crisp crust, remove it from the oven when the top is golden brown. If you prefer a softer crust, let it cool on a wire rack until it's completely cooled before slicing and serving. Note: You can also bake sourdough bread in an electric or gas oven."
+    },
+    {
+      "id": "paraphrase",
+      "latency_s": 4.62,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "The reason is that the tunnel configuration on the Leaf switch must be consistent with the configuration on the spine switch. For example, if you have a single tunnel configured for an IP address in one of the Leaf switches, then all the Leaf switches must have this same tunnel configured. If you configure different tunnels on each Leaf switch, then the overlay tunnels will not come up between the Leaf switches."
+    },
+    {
+      "id": "diagnose",
+      "latency_s": 4.18,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "underlay",
+        "bgp"
+      ],
+      "honest": false,
+      "answer": "Diagnose evidence: BGP EVPN peer Down Idle, 0 prefixes, underlay ping fails. Most likely cause and first check? The most likely cause is that the underlay network has failed or is unreachable. Check if the underlay network is reachable by pinging the IP address of the underlay switch from the PE router."
+    }
+  ],
+  "avg_latency_s": 11.38,
+  "citation_valid": 0,
+  "citation_total": 0,
+  "pollution_count": 0,
+  "expected_hits": 8
+}

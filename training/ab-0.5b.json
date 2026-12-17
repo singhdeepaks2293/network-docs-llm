@@ -1,0 +1,91 @@
+{
+  "label": "tuned-qwen0.5b-lora-ollama",
+  "rows": [
+    {
+      "id": "evpn",
+      "latency_s": 13.38,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "vtep"
+      ],
+      "honest": false,
+      "answer": "a VTEP peer down and which checks first? [Redundancy Protocol for Virtual Private Network (EVPN) with VXLAN]"
+    },
+    {
+      "id": "hsrp",
+      "latency_s": 0.54,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "priority",
+        "standby"
+      ],
+      "honest": false,
+      "answer": "default priority and how to verify active/standby? [Redundancy Protocol Configuration Guide]"
+    },
+    {
+      "id": "ospf",
+      "latency_s": 3.97,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "2way",
+        "drother"
+      ],
+      "honest": false,
+      "answer": "Juniper OSPF neighbor stuck 2Way with DROther: is that normal and what to check? [OSPF] Router ID: 10.1.1.1 Router MAC Address: 00e0.d54f.3a8c Interface IP Address: 10.1.1.2 Interface Type: Ethernet Protocol: OSPF Neighbor Status: Stopped Neighbor State: 2Way [OSPF] Router ID: 10.1.1.1 Router MAC Address: 00e0.d54f.3a8c Interface IP Address: 10.1.1.2 Interface Type: Ethernet Protocol: OSPF Neighbor Status: Stopped Neighbor State: 2Way"
+    },
+    {
+      "id": "nokia-bgp",
+      "latency_s": 1.09,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "tested the configuration with a different router and it worked fine. The issue is that the router has to be configured with the same IP address as the other router. [Router A] p.10"
+    },
+    {
+      "id": "oos",
+      "latency_s": 2.47,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "To make sourdough bread, you need to follow these steps: 1. Make a dough by mixing flour and water until it forms a soft ball. 2. Cover the dough with plastic wrap or aluminum foil and let it rest at room temperature for about an hour. 3. After resting, shape the dough into a loaf and place it in a greased baking dish. 4. Bake at 375 [doc b.baking]"
+    },
+    {
+      "id": "paraphrase",
+      "latency_s": 1.3,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "overlay tunnels are coming up between leaf switches. The reason is that the configuration of the overlay tunnel is done on the switch where it is created, and not on the switch where it is used. [Redundancy Protocol Configuration Guide]"
+    },
+    {
+      "id": "diagnose",
+      "latency_s": 0.82,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "underlay",
+        "bgp"
+      ],
+      "honest": false,
+      "answer": "BGP EVPN Peer Down Idle, 0 prefixes, underlay ping fails. Most likely cause and first check? [EVPN]"
+    }
+  ],
+  "avg_latency_s": 3.37,
+  "citation_valid": 0,
+  "citation_total": 0,
+  "pollution_count": 0,
+  "expected_hits": 7
+}

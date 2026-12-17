@@ -1,0 +1,87 @@
+{
+  "label": "tuned-qwen3b-lora-ollama",
+  "rows": [
+    {
+      "id": "evpn",
+      "latency_s": 51.98,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "vtep"
+      ],
+      "honest": false,
+      "answer": "The following are the steps to troubleshoot a VTEP peer down issue: 1. Verify that the VTEP peer is up by using the show evpn vxlan neighbor command. 2. Verify that the VTEP peer is reachable by using the ping command. 3. Verify that the VTEP peer is configured with the correct VXLAN tunnel endpoint (VTEP) address and VXLAN tunnel interface (VTI) address. 4. Verify that the VTEP peer is configured with the correct VXLAN tunnel endpoint (VTEP) address and VXLAN tunnel interface (VTI) address. 5. Verify that the VTEP peer is configured with the correct VXLAN tunnel endpoint (VTEP) address and VXLAN tunnel interface (VTI) address. 6. Verify that the VTEP peer is configured with the correct VXLAN tunnel endpoint (VTEP) address and VXLAN tunnel interface (VTI) address. 7. Verify that the VTEP peer is configured with the correct VXLAN tunnel endpoint"
+    },
+    {
+      "id": "hsrp",
+      "latency_s": 19.56,
+      "citation_valid": 0,
+      "citation_total": 1,
+      "pollution": [],
+      "expected_hit": [
+        "priority"
+      ],
+      "honest": false,
+      "answer": "The default priority is 128. To verify the current state of an HSRP group, use the show ip mroute command. Example: Router#show ip mroute Destination Address: 10.1.1.1 Next Hop: 10.1.1.2 Interface: GigabitEthernet0/0 Priority: 128 State: Active [Cisco Catalyst 3560 Series Switch Configuration Guide, p.14]"
+    },
+    {
+      "id": "ospf",
+      "latency_s": 19.24,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "The router is configured to use the default interface for OSPF, which is the loopback interface. The loopback interface is not a physical interface, so it does not have an IP address. Therefore, the neighbor state is stuck at 2-Way. To resolve this issue, you can configure an IP address on the loopback interface and then restart the OSPF process. [Juniper Networks Junos OS Command Reference, Release 17.3R1]"
+    },
+    {
+      "id": "nokia-bgp",
+      "latency_s": 21.34,
+      "citation_valid": 0,
+      "citation_total": 1,
+      "pollution": [],
+      "expected_hit": [
+        "bgp",
+        "neighbor"
+      ],
+      "honest": false,
+      "answer": "The following are the steps to check the BGP neighbor status: 1. Check the BGP neighbor configuration on both ends of the connection. 2. Verify that the BGP session is up and running. 3. Check the BGP session state. 4. Check the BGP session timers. 5. Check the BGP session counters. 6. Check the BGP session log messages. 7. Check the BGP session configuration on both ends of the connection. [doc p.10]"
+    },
+    {
+      "id": "oos",
+      "latency_s": 30.2,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "The following are some of the steps to make a basic sourdough loaf: 1. Mix flour and water to form a dough. 2. Let the dough rise for several hours, or until it has doubled in size. 3. Punch down the dough and shape it into a loaf. 4. Place the loaf in a greased baking pan and let it rise again for another hour. 5. Preheat the oven to 450\u00b0F (230\u00b0C). 6. Bake the loaf for about 30 minutes, or until it is golden brown and sounds hollow when tapped. 7. Remove the loaf from the oven and let it cool on a wire rack. [Baking sourdough bread]"
+    },
+    {
+      "id": "paraphrase",
+      "latency_s": 5.89,
+      "citation_valid": 0,
+      "citation_total": 1,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "The tunnel is not established because the remote end of the tunnel is not configured with a valid IP address. [doc p.10]"
+    },
+    {
+      "id": "diagnose",
+      "latency_s": 8.3,
+      "citation_valid": 0,
+      "citation_total": 1,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "Most likely cause is a link failure between the two routers. First check is to verify that the link is up and that the IP addresses are reachable. [doc p.12]"
+    }
+  ],
+  "avg_latency_s": 22.36,
+  "citation_valid": 0,
+  "citation_total": 4,
+  "pollution_count": 0,
+  "expected_hits": 4
+}

@@ -1,0 +1,21 @@
+{
+  "total": 1175,
+  "train": 1057,
+  "val": 118,
+  "preference": 300,
+  "by_type": {
+    "internet_qa": 802,
+    "rag_qa": 303,
+    "hard_negative": 5,
+    "rag_command": 49,
+    "diagnose": 16
+  },
+  "by_vendor": {
+    "ietf": 590,
+    "juniper": 214,
+    "cisco": 362,
+    "paloalto": 3,
+    "nokia": 4,
+    "": 2
+  }
+}

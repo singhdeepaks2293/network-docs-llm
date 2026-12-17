@@ -1,0 +1,34 @@
+# Dataset and raw downloads - never commit (vendor text)
+*.jsonl
+training/raw_internet/
+raw_internet/
+data/
+*.pdf
+
+# Merged models, GGUF, Ollama blobs - reproducible, too large
+merged-*/
+training/merged-*/
+*.gguf
+*.bin
+blobs/
+
+# HF upload bundle duplicates adapter weights
+hf-bundle/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*
+
+# Python / tooling
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+*.log
+
+# NOTE: training/adapter-qwen*/adapter_model.safetensors is committed on purpose.

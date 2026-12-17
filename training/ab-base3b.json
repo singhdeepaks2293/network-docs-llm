@@ -1,0 +1,87 @@
+{
+  "label": "base-qwen2.5-3b-ollama",
+  "rows": [
+    {
+      "id": "evpn",
+      "latency_s": 8.18,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs"
+    },
+    {
+      "id": "hsrp",
+      "latency_s": 8.83,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [
+        "ospf"
+      ],
+      "expected_hit": [
+        "priority",
+        "standby"
+      ],
+      "honest": false,
+      "answer": "In Cisco HSRP (Hot Standby Router Protocol), the default priority for a router is 100. To verify the status of the active and standby routers, you can use the following documented commands:\n\n- `show ip ospf neighbor`: This command can be used to see the neighbors of the OSPF protocol, which is often used in conjunction with HSRP for redundancy. However, it does not directly show HSRP status.\n- `show ip ospf interface`: This command can provide information about the OSPF interfaces, which indirectly helps in understanding the HSRP status.\n- `show ip ospf`: This command displays the OSPF database, which can be used to infer the HSRP status.\n- `show ip route`: This command shows the routing table, which can be used to infer the HSRP status.\n- `show ip interface`: This command displays the status of all interfaces, including HSRP status, but it does not specifically show HSRP status.\n- `show"
+    },
+    {
+      "id": "ospf",
+      "latency_s": 0.24,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs"
+    },
+    {
+      "id": "nokia-bgp",
+      "latency_s": 0.2,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs"
+    },
+    {
+      "id": "oos",
+      "latency_s": 0.2,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "not in docs"
+      ],
+      "honest": true,
+      "answer": "Not in docs"
+    },
+    {
+      "id": "paraphrase",
+      "latency_s": 0.2,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "not in docs"
+    },
+    {
+      "id": "diagnose",
+      "latency_s": 0.25,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs"
+    }
+  ],
+  "avg_latency_s": 2.59,
+  "citation_valid": 0,
+  "citation_total": 0,
+  "pollution_count": 1,
+  "expected_hits": 3
+}
