@@ -1,0 +1,304 @@
+{
+  "label": "citation-v2",
+  "model": "network-rag-qwen1.5b-lora-v2",
+  "questions": 25,
+  "avg_latency_s": 2.86,
+  "citation_valid": 11,
+  "citation_total": 11,
+  "grounded_with_valid_citation": 6,
+  "pollution_count": 0,
+  "expected_hits": 8,
+  "oos_honest": 8,
+  "oos_total": 8,
+  "rows": [
+    {
+      "id": "ospf",
+      "kind": "grounded",
+      "latency_s": 28.62,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "bgp",
+      "kind": "grounded",
+      "latency_s": 7.65,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "bgp",
+        "path"
+      ],
+      "honest": false,
+      "answer": "# show bgp l2vpn evpn evi 1 route-type 2\n                         BGP routing table entry for [2][100.11.11.11:1][0][48][0011001100C9][32][10.0.0.2]/24,\n                         version 7\n                         Paths: (1 available, best #1, table evi_1)\n                           Advertised to update-groups:\n                              1 [2] [100.11.11.11:1][0][48][0011001100C9][32][10.0.0.2]/24, [2] [100.11.11.11:1][0][48][0011001100C9][32][10.0.0.2]/24,\n                           Origin codes: i - I"
+    },
+    {
+      "id": "vxlan",
+      "kind": "grounded",
+      "latency_s": 0.83,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "evpn",
+      "kind": "grounded",
+      "latency_s": 2.86,
+      "citation_valid": 2,
+      "citation_total": 2,
+      "pollution": [],
+      "expected_hit": [
+        "evpn"
+      ],
+      "honest": false,
+      "answer": "Route type 3 \u2013 This performs multicast ro [1] BGP EVPN VXLAN Overview p.5 The EVPN control plane advertises the following types of information: EAD route advertisements may be sent for each EVPN instance or for each Ethernet segment. [1] BGP EVPN VXLAN Overview p.5"
+    },
+    {
+      "id": "vlan",
+      "kind": "grounded",
+      "latency_s": 5.47,
+      "citation_valid": 1,
+      "citation_total": 1,
+      "pollution": [],
+      "expected_hit": [
+        "vlan",
+        "trunk"
+      ],
+      "honest": false,
+      "answer": "Configure VLAN Trunking 203 [2] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.8 When configuring DLR ring ports in trunk mode, you must edit the trunk-allowed VLAN list to ensure unique VLAN membership across DLR rings. [Note] When a node has two or more DLR rings configured, a VLAN can only be present on one ring. [Note] When configuring DLR ring ports in trunk mode, you must edit the trunk-allowed VLAN list to ensure unique VLAN membership across DLR rings. [Note] When configuring DLR ring ports in trunk mode, you must edit the trunk-allowed VLAN list to ensure unique VLAN membership across DLR rings."
+    },
+    {
+      "id": "stp",
+      "kind": "grounded",
+      "latency_s": 1.02,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "dhcp",
+      "kind": "grounded",
+      "latency_s": 4.49,
+      "citation_valid": 2,
+      "citation_total": 2,
+      "pollution": [],
+      "expected_hit": [
+        "dhcp"
+      ],
+      "honest": false,
+      "answer": "The DHCP server can be configured to insert additional information in a DHCP message using vendor specific option 43. [2] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.140 After the DHCP server receives a DHCP DISCOVER message with option 60 and the string \"cisco pnp\" from the switch, the DHCP server sends the IP [2] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.140"
+    },
+    {
+      "id": "nat",
+      "kind": "grounded",
+      "latency_s": 1.11,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "mpls",
+      "kind": "grounded",
+      "latency_s": 0.4,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "qos",
+      "kind": "grounded",
+      "latency_s": 1.0,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "bfd",
+      "kind": "grounded",
+      "latency_s": 0.78,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "lacp",
+      "kind": "grounded",
+      "latency_s": 0.91,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "vrrp",
+      "kind": "grounded",
+      "latency_s": 4.53,
+      "citation_valid": 2,
+      "citation_total": 2,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "r in a LAN topology, fails, an election process takes place to determine if virtual device backups B or C should take over. [1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.185 If devices B and C are configured with the priorities of 101 and 100, respectively, device B is elected to become virtual device master because it has the higher priority. [1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.185"
+    },
+    {
+      "id": "hsrp",
+      "kind": "grounded",
+      "latency_s": 4.04,
+      "citation_valid": 2,
+      "citation_total": 2,
+      "pollution": [],
+      "expected_hit": [
+        "hsrp"
+      ],
+      "honest": false,
+      "answer": "The router selected by the protocol to be the active router receives and routes packets destined for the group's MAC address. [1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.40 For n routers running HSRP, there are n +1 IP and MAC addresses assigned. [1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.40"
+    },
+    {
+      "id": "ipsec",
+      "kind": "grounded",
+      "latency_s": 0.84,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "snmp",
+      "kind": "grounded",
+      "latency_s": 4.15,
+      "citation_valid": 2,
+      "citation_total": 2,
+      "pollution": [],
+      "expected_hit": [
+        "snmp"
+      ],
+      "honest": false,
+      "answer": "You can configure a switch to send REP-specific traps to notify the Simple Network Management Protocol (SNMP) server of link-operational status changes and port role changes. [1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.154 Configure SNMP Traps for REP 142 [2] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.6 Configure SNMP Traps for REP 142"
+    },
+    {
+      "id": "drother",
+      "kind": "grounded",
+      "latency_s": 0.79,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos1",
+      "kind": "oos",
+      "latency_s": 0.61,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos2",
+      "kind": "oos",
+      "latency_s": 0.18,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos3",
+      "kind": "oos",
+      "latency_s": 0.18,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos4",
+      "kind": "oos",
+      "latency_s": 0.19,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos5",
+      "kind": "oos",
+      "latency_s": 0.18,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos6",
+      "kind": "oos",
+      "latency_s": 0.18,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos7",
+      "kind": "oos",
+      "latency_s": 0.2,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos8",
+      "kind": "oos",
+      "latency_s": 0.19,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    }
+  ]
+}

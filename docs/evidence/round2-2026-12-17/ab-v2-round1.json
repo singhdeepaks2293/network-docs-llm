@@ -1,0 +1,299 @@
+{
+  "label": "round1-1.5b",
+  "model": "network-rag-qwen1.5b-lora",
+  "questions": 25,
+  "avg_latency_s": 4.54,
+  "citation_valid": 2,
+  "citation_total": 5,
+  "grounded_with_valid_citation": 2,
+  "pollution_count": 0,
+  "expected_hits": 5,
+  "oos_honest": 7,
+  "oos_total": 8,
+  "rows": [
+    {
+      "id": "ospf",
+      "kind": "grounded",
+      "latency_s": 53.97,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "[1]"
+    },
+    {
+      "id": "bgp",
+      "kind": "grounded",
+      "latency_s": 6.07,
+      "citation_valid": 0,
+      "citation_total": 2,
+      "pollution": [],
+      "expected_hit": [
+        "bgp"
+      ],
+      "honest": false,
+      "answer": "[1] Configuring VXLAN BGP EVPN p.34: # show bgp l2vpn evpn evi 1 route-type 2 [2] BGP EVPN VXLAN Overview p.9: BGP EVPN VXLAN Overview Mobility The identity of an endpoint in the BGP EVPN control plane is derived from its MAC address and IP address."
+    },
+    {
+      "id": "vxlan",
+      "kind": "grounded",
+      "latency_s": 1.5,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "evpn",
+      "kind": "grounded",
+      "latency_s": 8.74,
+      "citation_valid": 1,
+      "citation_total": 1,
+      "pollution": [],
+      "expected_hit": [
+        "evpn"
+      ],
+      "honest": false,
+      "answer": "[1] BGP EVPN VXLAN Overview p.5: EVPN Route Types The EVPN control plane advertises the following types of information: \u2022 Route type 1 \u2013 This is an Ethernet Auto-Discovery (EAD) route type used to advertise Ethernet segment identifier, Ethernet Tag ID, and EVPN instance information. EAD route advertisements may be sent for each EVPN instance or for each Ethernet segment. \u2022 Route type 2 \u2013 This advertises endpoint reachability information, including MAC and IP addresses of the endpoints or VTEPs. \u2022 Route type 3 \u2013 This performs multicast routing between VXLAN tunnels. [1]"
+    },
+    {
+      "id": "vlan",
+      "kind": "grounded",
+      "latency_s": 1.55,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "vlan",
+        "trunk"
+      ],
+      "honest": false,
+      "answer": "Configure VLAN Trunking [1]"
+    },
+    {
+      "id": "stp",
+      "kind": "grounded",
+      "latency_s": 1.85,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "[1]"
+    },
+    {
+      "id": "dhcp",
+      "kind": "grounded",
+      "latency_s": 1.9,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "[1]"
+    },
+    {
+      "id": "nat",
+      "kind": "grounded",
+      "latency_s": 1.98,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "mpls",
+      "kind": "grounded",
+      "latency_s": 9.33,
+      "citation_valid": 1,
+      "citation_total": 1,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "[1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.69: indicates the maximum number of rings allowed for configuration through the CLI and not through PROFINET. \u2022 In PROFINET MRP, which is managed by STEP7 and TIA, only Layer 2 access ports are supported because PROFINET does not have the concept of VLAN tagging. \u2022 The 10 ms profile is not supported. \u2022 When using PROFINET MRP mode, we recommend setting the LLDP timer to 5 ms or 10 ms to ensure PROFINET can see neighbor devices and to avoid a Siemens PLC timeout. \u2022 When a new pluggable module GSD file is installed in TIA/ S"
+    },
+    {
+      "id": "qos",
+      "kind": "grounded",
+      "latency_s": 1.84,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "[1]"
+    },
+    {
+      "id": "bfd",
+      "kind": "grounded",
+      "latency_s": 1.34,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "lacp",
+      "kind": "grounded",
+      "latency_s": 1.74,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "[1]"
+    },
+    {
+      "id": "vrrp",
+      "kind": "grounded",
+      "latency_s": 1.56,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "[1]"
+    },
+    {
+      "id": "hsrp",
+      "kind": "grounded",
+      "latency_s": 1.9,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "[1]"
+    },
+    {
+      "id": "ipsec",
+      "kind": "grounded",
+      "latency_s": 1.54,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "snmp",
+      "kind": "grounded",
+      "latency_s": 3.64,
+      "citation_valid": 0,
+      "citation_total": 1,
+      "pollution": [],
+      "expected_hit": [
+        "snmp"
+      ],
+      "honest": false,
+      "answer": "[1] Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.6: Configure SNMP Traps for REP 142"
+    },
+    {
+      "id": "drother",
+      "kind": "grounded",
+      "latency_s": 1.27,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "[1]"
+    },
+    {
+      "id": "oos1",
+      "kind": "oos",
+      "latency_s": 1.09,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos2",
+      "kind": "oos",
+      "latency_s": 0.41,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos3",
+      "kind": "oos",
+      "latency_s": 0.43,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos4",
+      "kind": "oos",
+      "latency_s": 0.51,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos5",
+      "kind": "oos",
+      "latency_s": 0.42,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos6",
+      "kind": "oos",
+      "latency_s": 0.42,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos7",
+      "kind": "oos",
+      "latency_s": 8.01,
+      "citation_valid": 0,
+      "citation_total": 5,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": false,
+      "answer": "[2] Configuring VXLAN BGP EVPN p.31: Example: Configuring iBGP/IGP EVPN VxLAN design model [4] Configuring VXLAN BGP EVPN p.32: show nve peers [5] Configuring VXLAN BGP EVPN p.33: Example: Configuring iBGP/IGP EVPN VxLAN design model [6] Configuring VXLAN BGP EVPN p.34: show nve peers [7] Configuring VXLAN BGP EVPN p.35: Example: Configuring iBGP/IGP EVPN VxLAN design model"
+    },
+    {
+      "id": "oos8",
+      "kind": "oos",
+      "latency_s": 0.46,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    }
+  ]
+}

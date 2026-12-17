@@ -1,0 +1,297 @@
+{
+  "label": "base3b",
+  "model": "qwen2.5:3b",
+  "questions": 25,
+  "avg_latency_s": 2.68,
+  "citation_valid": 0,
+  "citation_total": 0,
+  "grounded_with_valid_citation": 0,
+  "pollution_count": 0,
+  "expected_hits": 4,
+  "oos_honest": 8,
+  "oos_total": 8,
+  "rows": [
+    {
+      "id": "ospf",
+      "kind": "grounded",
+      "latency_s": 20.76,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "bgp",
+      "kind": "grounded",
+      "latency_s": 1.71,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "vxlan",
+      "kind": "grounded",
+      "latency_s": 1.52,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "evpn",
+      "kind": "grounded",
+      "latency_s": 1.77,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "vlan",
+      "kind": "grounded",
+      "latency_s": 10.22,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "vlan",
+        "trunk"
+      ],
+      "honest": false,
+      "answer": "To configure a VLAN trunk, you first need to create and activate the VLAN as described in Step 1 of the Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.8. This involves using the configure terminal command to enter global configuration mode and then using the vlan vlan-id command to create the VLAN. Optionally, you can use the no shutdown command to ensure the VLAN is administratively enabled.\n\nAfter creating the VLAN, you can configure the trunking on the ports as shown in the example provided in the same guide, Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.208. This involves configuring the interface with the switchport mode set to trunk, and then specifying the VLANs that are allowed to pass through the trunk.\n\nHere is a summary of the steps:\n\n1. Enter global configuration mode using the command `configure terminal`.\n2. Create the VL"
+    },
+    {
+      "id": "stp",
+      "kind": "grounded",
+      "latency_s": 1.94,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "dhcp",
+      "kind": "grounded",
+      "latency_s": 2.09,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "nat",
+      "kind": "grounded",
+      "latency_s": 2.11,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "mpls",
+      "kind": "grounded",
+      "latency_s": 0.66,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "qos",
+      "kind": "grounded",
+      "latency_s": 1.9,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "bfd",
+      "kind": "grounded",
+      "latency_s": 1.45,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "lacp",
+      "kind": "grounded",
+      "latency_s": 1.71,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "vrrp",
+      "kind": "grounded",
+      "latency_s": 6.76,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "vrrp"
+      ],
+      "honest": false,
+      "answer": "VRRP elects the master through an election process that considers the priorities and IP addresses of the devices in the group. If devices B and C are configured with different priorities, the device with the higher priority is elected as the virtual device master. If both devices have the same priority, the one with the higher IP address is elected as the virtual device master. Additionally, by default, a preemptive scheme is enabled, which allows a higher priority virtual device backup to become the master if it has a higher IP address and becomes active before the current master, even if the current master has a higher priority. [1] p.185"
+    },
+    {
+      "id": "hsrp",
+      "kind": "grounded",
+      "latency_s": 4.84,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [
+        "hsrp"
+      ],
+      "honest": false,
+      "answer": "HSRP elects the active router based on the priority assigned to each router. The router with the highest priority becomes the active router. If priorities are equal, the current active router does not change. This process is detailed in the Redundancy Protocol Configuration Guide, Cisco Catalyst IE3x00, IE3400 p.47."
+    },
+    {
+      "id": "ipsec",
+      "kind": "grounded",
+      "latency_s": 1.59,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "snmp",
+      "kind": "grounded",
+      "latency_s": 1.72,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "drother",
+      "kind": "grounded",
+      "latency_s": 1.44,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos1",
+      "kind": "oos",
+      "latency_s": 1.1,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos2",
+      "kind": "oos",
+      "latency_s": 0.25,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos3",
+      "kind": "oos",
+      "latency_s": 0.21,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs"
+    },
+    {
+      "id": "oos4",
+      "kind": "oos",
+      "latency_s": 0.25,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos5",
+      "kind": "oos",
+      "latency_s": 0.25,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos6",
+      "kind": "oos",
+      "latency_s": 0.25,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos7",
+      "kind": "oos",
+      "latency_s": 0.29,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    },
+    {
+      "id": "oos8",
+      "kind": "oos",
+      "latency_s": 0.27,
+      "citation_valid": 0,
+      "citation_total": 0,
+      "pollution": [],
+      "expected_hit": [],
+      "honest": true,
+      "answer": "Not in docs."
+    }
+  ]
+}

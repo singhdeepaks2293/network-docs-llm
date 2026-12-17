@@ -1,0 +1,14 @@
+{
+  "total": 2528,
+  "length_excluded": 1678,
+  "dupe_excluded": 9,
+  "sample_excluded": 15,
+  "clean": 826,
+  "few_sentences_excluded": 292,
+  "grounded": 534,
+  "oos": 220,
+  "hard_negative": 150,
+  "train": 804,
+  "val": 100,
+  "total_examples": 904
+}
