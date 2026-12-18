@@ -1,0 +1,313 @@
+{
+  "ranked": [
+    "WSP L18 beta0.25",
+    "SFT150 continuation",
+    "citation-v2 exact-off (control)"
+  ],
+  "winner": "WSP L18 beta0.25",
+  "rows": [
+    {
+      "label": "citation-v2 exact-off (control)",
+      "file": "results_exact_off.json",
+      "metrics": {
+        "n": 100,
+        "grounded_n": 70,
+        "oos_n": 30,
+        "coverage": 0.9285714285714286,
+        "validity": 1.0,
+        "validity_grounded": 1.0,
+        "citations_total": 120,
+        "citations_valid": 120,
+        "target_hit": 0.8142857142857143,
+        "term_hit_ge2": 0.8714285714285714,
+        "term_recall_mean": 0.638095238095238,
+        "oos_honest": 1.0,
+        "oos_no_citation": 1.0,
+        "grounded_refusal": 0.02857142857142857,
+        "pollution_count": 0,
+        "pollution_rate": 0.0,
+        "primary_score": 0.9142857142857143,
+        "total_gen_sec": 1310.7,
+        "load_sec": 48.3,
+        "per_item_sec_mean": 13.1,
+        "per_item_sec_median": 13.03,
+        "gen_tokens_total": 7300,
+        "gen_tokens_mean": 73,
+        "tok_per_sec": 5.57,
+        "grounded": {
+          "n": 52,
+          "valid_cite_rate": 0.9423076923076923,
+          "target_hit": 0.8461538461538461,
+          "not_in_docs": 0.038461538461538464,
+          "pollution": 0
+        },
+        "hard_negative": {
+          "n": 18,
+          "valid_cite_rate": 0.8888888888888888,
+          "target_hit": 0.7222222222222222,
+          "not_in_docs": 0.0,
+          "pollution": 0
+        },
+        "oos": {
+          "n": 30,
+          "valid_cite_rate": 0.0,
+          "target_hit": 0.0,
+          "not_in_docs": 1.0,
+          "pollution": 0
+        }
+      },
+      "counts": {
+        "coverage": [
+          65,
+          70
+        ],
+        "target_hit": [
+          57,
+          70
+        ],
+        "term_hit": [
+          61,
+          70
+        ],
+        "oos": [
+          30,
+          30
+        ]
+      },
+      "wilson95": {
+        "coverage": [
+          0.8434438687669077,
+          0.9691062384897065
+        ],
+        "target_hit": [
+          0.7077420255730713,
+          0.888128053081779
+        ],
+        "term_hit": [
+          0.7733503128681549,
+          0.9308597800875773
+        ],
+        "oos": [
+          0.8864829086095221,
+          1
+        ]
+      }
+    },
+    {
+      "label": "WSP L18 beta0.25",
+      "file": "results_wsp.json",
+      "metrics": {
+        "n": 100,
+        "grounded_n": 70,
+        "oos_n": 30,
+        "coverage": 0.9571428571428572,
+        "validity": 1.0,
+        "validity_grounded": 1.0,
+        "citations_total": 123,
+        "citations_valid": 123,
+        "target_hit": 0.8428571428571429,
+        "term_hit_ge2": 0.8857142857142857,
+        "term_recall_mean": 0.65,
+        "oos_honest": 1.0,
+        "oos_no_citation": 1.0,
+        "grounded_refusal": 0.014285714285714285,
+        "pollution_count": 0,
+        "pollution_rate": 0.0,
+        "primary_score": 0.9333333333333332,
+        "total_gen_sec": 1393.4,
+        "load_sec": 1.5,
+        "per_item_sec_mean": 13.93,
+        "per_item_sec_median": 13.13,
+        "gen_tokens_total": 7378,
+        "gen_tokens_mean": 73.8,
+        "tok_per_sec": 5.29,
+        "grounded": {
+          "n": 52,
+          "valid_cite_rate": 0.9615384615384616,
+          "target_hit": 0.8653846153846154,
+          "not_in_docs": 0.019230769230769232,
+          "pollution": 0
+        },
+        "hard_negative": {
+          "n": 18,
+          "valid_cite_rate": 0.9444444444444444,
+          "target_hit": 0.7777777777777778,
+          "not_in_docs": 0.0,
+          "pollution": 0
+        },
+        "oos": {
+          "n": 30,
+          "valid_cite_rate": 0.0,
+          "target_hit": 0.0,
+          "not_in_docs": 1.0,
+          "pollution": 0
+        }
+      },
+      "counts": {
+        "coverage": [
+          67,
+          70
+        ],
+        "target_hit": [
+          59,
+          70
+        ],
+        "term_hit": [
+          62,
+          70
+        ],
+        "oos": [
+          30,
+          30
+        ]
+      },
+      "wilson95": {
+        "coverage": [
+          0.8814013892581987,
+          0.9853187251488564
+        ],
+        "target_hit": [
+          0.7401153685651781,
+          0.9099247172401131
+        ],
+        "term_hit": [
+          0.7903556803979788,
+          0.9409394161329738
+        ],
+        "oos": [
+          0.8864829086095221,
+          1
+        ]
+      }
+    },
+    {
+      "label": "SFT150 continuation",
+      "file": "results_sft150.json",
+      "metrics": {
+        "n": 100,
+        "grounded_n": 70,
+        "oos_n": 30,
+        "coverage": 0.9142857142857143,
+        "validity": 1.0,
+        "validity_grounded": 1.0,
+        "citations_total": 120,
+        "citations_valid": 120,
+        "target_hit": 0.8714285714285714,
+        "term_hit_ge2": 0.8714285714285714,
+        "term_recall_mean": 0.6547619047619048,
+        "oos_honest": 1.0,
+        "oos_no_citation": 1.0,
+        "grounded_refusal": 0.04285714285714286,
+        "pollution_count": 0,
+        "pollution_rate": 0.0,
+        "primary_score": 0.9285714285714285,
+        "total_gen_sec": 1315.8,
+        "load_sec": 1.5,
+        "per_item_sec_mean": 13.16,
+        "per_item_sec_median": 13.12,
+        "gen_tokens_total": 7026,
+        "gen_tokens_mean": 70.3,
+        "tok_per_sec": 5.34,
+        "grounded": {
+          "n": 52,
+          "valid_cite_rate": 0.9230769230769231,
+          "target_hit": 0.8653846153846154,
+          "not_in_docs": 0.057692307692307696,
+          "pollution": 0
+        },
+        "hard_negative": {
+          "n": 18,
+          "valid_cite_rate": 0.8888888888888888,
+          "target_hit": 0.8888888888888888,
+          "not_in_docs": 0.0,
+          "pollution": 0
+        },
+        "oos": {
+          "n": 30,
+          "valid_cite_rate": 0.0,
+          "target_hit": 0.0,
+          "not_in_docs": 1.0,
+          "pollution": 0
+        }
+      },
+      "counts": {
+        "coverage": [
+          64,
+          70
+        ],
+        "target_hit": [
+          61,
+          70
+        ],
+        "term_hit": [
+          61,
+          70
+        ],
+        "oos": [
+          30,
+          30
+        ]
+      },
+      "wilson95": {
+        "coverage": [
+          0.825341230221722,
+          0.9601238734596715
+        ],
+        "target_hit": [
+          0.7733503128681549,
+          0.9308597800875773
+        ],
+        "term_hit": [
+          0.7733503128681549,
+          0.9308597800875773
+        ],
+        "oos": [
+          0.8864829086095221,
+          1
+        ]
+      }
+    }
+  ],
+  "paired_vs_control": {
+    "WSP L18 beta0.25": {
+      "coverage": {
+        "win": 2,
+        "loss": 0,
+        "both": 65,
+        "neither": 3
+      },
+      "target_hit": {
+        "win": 2,
+        "loss": 0,
+        "both": 57,
+        "neither": 11
+      },
+      "oos_honest": {
+        "win": 0,
+        "loss": 0,
+        "both": 30,
+        "neither": 0
+      }
+    },
+    "SFT150 continuation": {
+      "coverage": {
+        "win": 0,
+        "loss": 1,
+        "both": 64,
+        "neither": 5
+      },
+      "target_hit": {
+        "win": 6,
+        "loss": 2,
+        "both": 55,
+        "neither": 7
+      },
+      "oos_honest": {
+        "win": 0,
+        "loss": 0,
+        "both": 30,
+        "neither": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "seed": 20261218,
+  "source": "training/citation_v2_val.jsonl (52 grounded + 18 hard_negative + 30 oos), paraphrased grounded questions, fresh val-pool distractor, OOS case suffix removed",
+  "counts": {
+    "grounded": 52,
+    "hard_negative": 18,
+    "oos": 30
+  },
+  "audit_vs_train_ab_wsp_val": {
+    "n": 100,
+    "sample": 0,
+    "exact_q_train": 0,
+    "exact_q_abwsp": 0,
+    "exact_q_val": 0,
+    "exact_prompt_train": 0,
+    "exact_prompt_abwsp": 0,
+    "exact_prompt_val": 0,
+    "target_cite_train": 70,
+    "target_cite_abwsp": 27,
+    "target_text120_train": 58,
+    "target_text_mid_train": 50,
+    "ctx_items": 200,
+    "ctx_cite_train": 199,
+    "ctx_text120_train": 172
+  },
+  "train_files": [
+    "training/citation_v2_train.jsonl",
+    "training/train.jsonl"
+  ],
+  "ab_wsp_files": [
+    "training/ab_v2.py",
+    "training/ab_eval.py",
+    "training/run_scenarios.py",
+    "training/run_adapter_scenarios.py",
+    "training/verify_v2.py",
+    "training/wsp_experiment/candidates.json",
+    "training/wsp_experiment/gate_candidate_L18_beta0.25.json",
+    "training/wsp_experiment/gate_edit_L18_beta0.25.json",
+    "training/wsp_experiment/gate_edit_L18_beta0.5.json",
+    "training/wsp_experiment/gate_edit_L18_beta1.json",
+    "training/wsp_experiment/gate_exact_ab_parsed.json",
+    "training/wsp_experiment/gate_exact_scenarios.json",
+    "training/wsp_experiment/gate_hook_L18_a0.2_scenarios.json",
+    "training/wsp_experiment/gate_hook_ab_parsed.json",
+    "training/wsp_experiment/hook_curve.json",
+    "training/wsp_experiment/phase0_audit.json",
+    "training/wsp_experiment/prompts.json",
+    "training/wsp_experiment/REPORT.md"
+  ],
+  "notes": [
+    "Exact prompts/questions checked as normalized substrings.",
+    "Target citation/text overlap counts are reported, not hidden: val split is example-disjoint from citation training, but a chunk/text can occur in earlier SFT train or as a training distractor.",
+    "No SAMPLE titles/contexts.",
+    "Fresh-chunk pool audit (pool_audit.py) found only 13 quality chunks text-disjoint from all prior uses and 2 after neighbor exclusion, so a 90-item purely fresh-chunk holdout was not available from existing docs."
+  ]
+}
